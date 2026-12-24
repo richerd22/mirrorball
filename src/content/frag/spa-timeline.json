@@ -1,0 +1,58 @@
+[
+ {
+  "date": "1975-02-06",
+  "label": "France launches Starlette",
+  "detail": "A 24-centimeter ball with a uranium core and 60 corner cubes.",
+  "source_url": "https://ilrs.cddis.eosdis.nasa.gov/missions/satellite_missions/current_missions/stel_general.html",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1976-05-04",
+  "label": "LAGEOS goes up",
+  "detail": "NASA's 60-centimeter ball of 426 prisms, with a plaque by Carl Sagan inside.",
+  "source_url": "https://earth.gsfc.nasa.gov/geo/missions/lageos",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1986-08-12",
+  "label": "Japan launches Ajisai",
+  "detail": "A 2.15-meter ball with 318 mirrors for sunlight and 1,436 corner cubes for lasers.",
+  "source_url": "https://ilrs.cddis.eosdis.nasa.gov/missions/satellite_missions/current_missions/ajis_general.html",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1999-06-05",
+  "label": "Starshine-1 leaves the shuttle",
+  "detail": "Discovery releases a ball of 878 small mirrors, part of a project that had 25,030 students polishing.",
+  "source_url": "https://eoportal.org/satellite-missions/starshine",
+  "era": "1970-1999"
+ },
+ {
+  "date": "2012-02-13",
+  "label": "LARES rides the first Vega rocket",
+  "detail": "A tungsten alloy ball with 92 corner cubes, built to test general relativity.",
+  "source_url": "https://www.eoportal.org/satellite-missions/lares",
+  "era": "2000-now"
+ },
+ {
+  "date": "2018-01-21",
+  "label": "Rocket Lab launches the Humanity Star",
+  "detail": "A meter-wide flashing ball that burns up about two months later.",
+  "source_url": "https://skyandtelescope.org/astronomy-news/observing-news/humanity-star/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2022-07-13",
+  "label": "LARES 2 is launched",
+  "detail": "A 42-centimeter ball with 303 corner cubes goes up on the first Vega-C.",
+  "source_url": "https://www.eoportal.org/satellite-missions/lares-2",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-12-01",
+  "label": "A half-buried ball opens in Miami Beach",
+  "detail": "Christopher Joshua Benton's A Lore Supreme is 44 feet wide with 7,000 facets.",
+  "source_url": "https://www.designboom.com/art/7000-flickering-mirrors-giant-disco-ball-miami-beach-faena-christopher-joshua-benton/",
+  "era": "2000-now"
+ }
+]

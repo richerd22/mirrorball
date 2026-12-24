@@ -1,0 +1,191 @@
+[
+ {
+  "name": "LAGEOS-1",
+  "place": "Orbit, about 5,900 km up",
+  "year": "1976",
+  "kind": "Space",
+  "size": "60 cm, 407 kg",
+  "detail": "426 corner cubes over a brass core; carries a plaque designed by Carl Sagan.",
+  "source_url": "https://earth.gsfc.nasa.gov/geo/missions/lageos"
+ },
+ {
+  "name": "LAGEOS-2",
+  "place": "Orbit, about 5,600 km up at its lowest",
+  "year": "1992",
+  "kind": "Space",
+  "size": "60 cm, 405 kg",
+  "detail": "Italian-built twin with 426 corner cubes, launched on October 22, 1992.",
+  "source_url": "https://earth.gsfc.nasa.gov/geo/missions/lageos"
+ },
+ {
+  "name": "Starlette",
+  "place": "Orbit, 812 to 1,114 km up",
+  "year": "1975",
+  "kind": "Space",
+  "size": "24 cm, 47.5 kg",
+  "detail": "French ball with a uranium alloy core and 60 corner cubes, used to study gravity and tides.",
+  "source_url": "https://ilrs.cddis.eosdis.nasa.gov/missions/satellite_missions/current_missions/stel_general.html"
+ },
+ {
+  "name": "Stella",
+  "place": "Orbit, 804 to 812 km up",
+  "year": "1993",
+  "kind": "Space",
+  "size": "24 cm, 48 kg",
+  "detail": "Starlette's sister, flown on a near-polar orbit.",
+  "source_url": "https://ilrs.cddis.eosdis.nasa.gov/missions/satellite_missions/current_missions/stel_general.html"
+ },
+ {
+  "name": "Ajisai",
+  "place": "Orbit, about 1,490 km up",
+  "year": "1986",
+  "kind": "Space",
+  "size": "2.15 m, 685 kg",
+  "detail": "Japanese ball with 318 mirrors for sunlight and 1,436 corner cubes for lasers.",
+  "source_url": "https://ilrs.cddis.eosdis.nasa.gov/missions/satellite_missions/current_missions/ajis_general.html"
+ },
+ {
+  "name": "Etalon-1",
+  "place": "Orbit, about 19,120 km up",
+  "year": "1989",
+  "kind": "Space",
+  "size": "1.294 m, 1,415 kg",
+  "detail": "2,146 corner cubes; launched January 10, 1989, alongside GLONASS navigation satellites.",
+  "source_url": "https://ilrs.cddis.eosdis.nasa.gov/missions/satellite_missions/current_missions/eta1_general.html"
+ },
+ {
+  "name": "Etalon-2",
+  "place": "Orbit, about 19,120 km up",
+  "year": "1989",
+  "kind": "Space",
+  "size": "1.294 m, 1,415 kg",
+  "detail": "Twin of Etalon-1, launched May 31, 1989.",
+  "source_url": "https://ilrs.cddis.eosdis.nasa.gov/missions/satellite_missions/current_missions/eta1_general.html"
+ },
+ {
+  "name": "Larets",
+  "place": "Orbit, 691 km up",
+  "year": "2003",
+  "kind": "Space",
+  "size": "24 cm, 23.28 kg",
+  "detail": "60 corner cubes; launched September 27, 2003.",
+  "source_url": "https://ilrs.gsfc.nasa.gov/missions/satellite_missions/current_missions/lare_general.html"
+ },
+ {
+  "name": "LARES",
+  "place": "Orbit, about 1,450 km up",
+  "year": "2012",
+  "kind": "Space",
+  "size": "37.6 cm, about 400 kg",
+  "detail": "One piece of tungsten alloy with 92 corner cubes, launched on the first Vega rocket.",
+  "source_url": "https://www.eoportal.org/satellite-missions/lares"
+ },
+ {
+  "name": "LARES 2",
+  "place": "Orbit, about 5,893 km up",
+  "year": "2022",
+  "kind": "Space",
+  "size": "42.4 cm, about 295 kg",
+  "detail": "Nickel alloy ball with 303 corner cubes, launched on the first Vega-C.",
+  "source_url": "https://www.eoportal.org/satellite-missions/lares-2"
+ },
+ {
+  "name": "Starshine-1",
+  "place": "Orbit, about 387 km up",
+  "year": "1999-2000",
+  "kind": "Space",
+  "size": "47.5 cm, 39 kg",
+  "detail": "878 polished mirrors, each 25 mm wide; released from the shuttle Discovery on June 5, 1999.",
+  "source_url": "https://eoportal.org/satellite-missions/starshine"
+ },
+ {
+  "name": "Starshine-2",
+  "place": "Orbit, from the shuttle Endeavour",
+  "year": "2001-2002",
+  "kind": "Space",
+  "size": "47.5 cm, 39 kg",
+  "detail": "846 mirrors polished by students in 26 countries, with gas jets to spin it. The laser ranging service counts 858.",
+  "source_url": "https://eoportal.org/satellite-missions/starshine"
+ },
+ {
+  "name": "Starshine-3",
+  "place": "Orbit, about 500 km up",
+  "year": "2001-2003",
+  "kind": "Space",
+  "size": "About 94 cm, 91 kg",
+  "detail": "About 1,500 mirrors polished by some 40,000 students in 30 countries; launched September 30, 2001, from Kodiak Island, Alaska.",
+  "source_url": "https://eoportal.org/satellite-missions/starshine"
+ },
+ {
+  "name": "Humanity Star",
+  "place": "Orbit, circling every 90 minutes",
+  "year": "2018",
+  "kind": "Space",
+  "size": "About 1 m, 8 kg",
+  "detail": "Rocket Lab's carbon fiber sphere with 65 reflective panels; burned up around March 23, 2018.",
+  "source_url": "https://skyandtelescope.org/astronomy-news/observing-news/humanity-star/"
+ },
+ {
+  "name": "Bacardi record ball",
+  "place": "Moscow",
+  "year": "2012",
+  "kind": "Giant",
+  "size": "9.98 m",
+  "detail": "The ball Bestival beat, made for a Bacardi-sponsored party in April 2012.",
+  "source_url": "https://www.architen.com/?p=4216"
+ },
+ {
+  "name": "Derek Dyer's record ball",
+  "place": "Salt Lake City",
+  "year": "2003",
+  "kind": "Giant",
+  "size": "Not stated",
+  "detail": "Begun in 2002 to beat the listed record; by his account, published in the 2005 Guinness book.",
+  "source_url": "https://cityweekly.net/BuzzBlog/archives/2010/02/19/derek-dyer"
+ },
+ {
+  "name": "Louisville tribute ball",
+  "place": "Louisville, Kentucky",
+  "year": "2016",
+  "kind": "Giant",
+  "size": "11 ft, 2,300 lb",
+  "detail": "Glass-covered ball costing $50,000, called the largest in Kentucky.",
+  "source_url": "https://www.nbcnews.com/news/us-news/disco-dead-ball-still-spins-louisville-n603441"
+ },
+ {
+  "name": "Lee Tung Avenue ball",
+  "place": "Central Piazza, Lee Tung Avenue, Hong Kong",
+  "year": "2022",
+  "kind": "Giant",
+  "size": "7 m",
+  "detail": "More than 2,000 mirrors, hung over a shopping street from November 17, 2022.",
+  "source_url": "https://www.marketing-interactive.com/lee-tung-avenue-turns-into-retro-disco"
+ },
+ {
+  "name": "The Orb",
+  "place": "Black Rock City, Nevada (Burning Man)",
+  "year": "2018",
+  "kind": "Giant",
+  "size": "80 ft",
+  "detail": "Inflated spherical mirror by Bjarke Ingels and Jakob Lange; a reflective balloon, not a tiled ball. Its width is also given as nearly 100 ft.",
+  "source_url": "https://www.archdaily.com/en/901071/bigs-giant-reflective-orb-takes-shape-at-burning-man-2018"
+ },
+ {
+  "name": "Our Beating Heart",
+  "place": "Bristol Light Festival",
+  "year": "2025",
+  "kind": "Art",
+  "size": "Not stated",
+  "detail": "Studio Vertigo's revolving mirrored heart with 11,000 tiles.",
+  "source_url": "https://businessbiscuit.com/business-news/culture-news-comment/bristol-light-festival-mirrorball/"
+ },
+ {
+  "name": "Lane 23 globe",
+  "place": "Tun Razak Exchange, Kuala Lumpur",
+  "year": "2026",
+  "kind": "Venue",
+  "size": "Not stated",
+  "detail": "A flipped mirror ball: a lit globe surrounded by mirrors, in a club designed by K2LD.",
+  "source_url": "https://www.indesignlive.com/projects/lane-23-kuala-lumpur-nightclub/amp"
+ }
+]

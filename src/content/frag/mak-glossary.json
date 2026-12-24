@@ -1,0 +1,98 @@
+[
+ {
+  "term": "Belly band",
+  "definition": "The first strip of mirror, laid around the middle of a ball, called this by Louisville maker Yolanda Baker.",
+  "section": "build",
+  "source_url": "https://www.oprah.com/inspiration/yolanda-baker-disco-ball-maker"
+ },
+ {
+  "term": "Core",
+  "definition": "The body under the glass: aluminum, plastic, foam or fiberglass.",
+  "section": "build",
+  "source_url": "https://www.steinigke.de/en/mpn5010110a-eurolite-mirror-ball-50cm.html"
+ },
+ {
+  "term": "EPS foam",
+  "definition": "Expanded polystyrene, the lightweight core used in some large catalog balls.",
+  "section": "build",
+  "source_url": "https://thedjhookup.com/products/prox-mb-48"
+ },
+ {
+  "term": "Continuous axle",
+  "definition": "A rod through the ball from pole to pole that gives it mechanical strength.",
+  "section": "build",
+  "source_url": "https://www.steinigke.de/en/mpn5010110a-eurolite-mirror-ball-50cm.html"
+ },
+ {
+  "term": "Safety eyelet",
+  "definition": "A second attachment point on a ball for a safety chain. Fitting one is work for a qualified rigger.",
+  "section": "build",
+  "source_url": "https://www.steinigke.de/en/mpn50101150-eurolite-mirror-ball-75cm.html"
+ },
+ {
+  "term": "DMX motor",
+  "definition": "A ball motor whose speed and direction can be run from a lighting desk.",
+  "section": "build",
+  "source_url": "https://www.steinigke.de/en/mpn50301530.html"
+ },
+ {
+  "term": "Law of reflection",
+  "definition": "Light leaves a mirror at the same angle it arrived.",
+  "section": "light",
+  "source_url": "https://openbooks.lib.msu.edu/collegephysics2/chapter/the-law-of-reflection-2/"
+ },
+ {
+  "term": "Specular reflection",
+  "definition": "Mirror-like reflection from a smooth surface, which keeps parallel rays parallel.",
+  "section": "light",
+  "source_url": "https://openbooks.lib.msu.edu/collegephysics2/chapter/the-law-of-reflection-2/"
+ },
+ {
+  "term": "Diffuse reflection",
+  "definition": "Scattering from a rough surface, which sends light in many directions.",
+  "section": "light",
+  "source_url": "https://openbooks.lib.msu.edu/collegephysics2/chapter/the-law-of-reflection-2/"
+ },
+ {
+  "term": "Pinhead mirror",
+  "definition": "A mirror small enough to work like the hole in a pinhole camera, throwing an image of the light source. Astronomers use the name for the tiles on a disco ball.",
+  "section": "light",
+  "source_url": "https://research.chalmers.se/publication/539943/file/539943_Fulltext.pdf"
+ },
+ {
+  "term": "Ghost image",
+  "definition": "An extra spot beside the main one, likely caused by reflections between the two surfaces of a mirror coated on the back.",
+  "section": "light",
+  "source_url": "https://research.chalmers.se/publication/539943/file/539943_Fulltext.pdf"
+ },
+ {
+  "term": "Pinspot",
+  "definition": "A small fixture with a narrow beam, made to light one object such as a mirror ball.",
+  "section": "light",
+  "source_url": "https://www.bax-shop.co.uk/blog/lighting-decoration/the-mirror-ball-the-reborn-relic/"
+ },
+ {
+  "term": "PAR 36",
+  "definition": "A sealed reflector lamp used in pinspots, commonly 6 volts and 30 watts.",
+  "section": "light",
+  "source_url": "https://worldofstereo.com/adj-ll-4515-halogen-par-36-lamp-6v-30w/"
+ },
+ {
+  "term": "Scanner",
+  "definition": "A lighting fixture that steers its beam with a moving mirror.",
+  "section": "light",
+  "source_url": "https://www.thomann.co.uk/onlineexpert_page_effects_lights_lighting_effect_types.html"
+ },
+ {
+  "term": "Caustic",
+  "definition": "A pattern of focused light thrown by something shiny or clear, such as the sparkle under moving water.",
+  "section": "light",
+  "source_url": "https://developer.nvidia.com/blog/generating-ray-traced-caustic-effects-in-unreal-engine-4-part-1/"
+ },
+ {
+  "term": "Variance",
+  "definition": "FDA approval that laser show makers must request before selling or operating Class IIIb and IV show equipment.",
+  "section": "light",
+  "source_url": "https://www.fda.gov/radiation-emitting-products/home-business-and-entertainment-products/laser-light-shows"
+ }
+]

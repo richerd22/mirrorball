@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>What the light is doing | The Mirror Ball</title><meta name="description" content="Every tile is a flat mirror pointing in its own direction, so one narrow beam goes in and thousands come out. Far enough away, each spot on the wall is a picture of the lamp, which is why the spots turn round even though the tiles are square. Turn the ball and the spots sweep at up to twice its spee"><link rel="canonical" href="https://mirrorball.cold.fyi/light/"><meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#06201d"><meta property="og:type" content="article"><meta property="og:site_name" content="cold.fyi">
+<meta property="og:title" content="What the light is doing | The Mirror Ball"><meta property="og:description" content="Every tile is a flat mirror pointing in its own direction, so one narrow beam goes in and thousands come out. Far enough away, each spot on the wall is a picture of the lamp, which is why the spots turn round even though the tiles are square. Turn the ball and the spots sweep at up to twice its spee"><meta property="og:url" content="https://mirrorball.cold.fyi/light/">
+<meta property="og:image" content="https://mirrorball.cold.fyi/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preload" href="/fonts/gravitas-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('mirrorball-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What the light is doing", "description": "Every tile is a flat mirror pointing in its own direction, so one narrow beam goes in and thousands come out. Far enough away, each spot on the wall is a picture of the lamp, which is why the spots turn round even though the tiles are square. Turn the ball and the spots sweep at up to twice its spee", "url": "https://mirrorball.cold.fyi/light/", "inLanguage": "en", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "image": "https://mirrorball.cold.fyi/og.png", "author": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "publisher": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "isPartOf": {"@type": "CreativeWork", "name": "The Mirror Ball: how mirror balls work", "url": "https://mirrorball.cold.fyi/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "The Mirror Ball", "item": "https://mirrorball.cold.fyi/"}, {"@type": "ListItem", "position": 2, "name": "What the light is doing", "item": "https://mirrorball.cold.fyi/light/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why are mirror ball spots round when the tiles are square?", "acceptedAnswer": {"@type": "Answer", "text": "At a distance each spot is an image of the light source, the way a pinhole camera makes one, and the source is round. Close to the ball the spots still look square."}}, {"@type": "Question", "name": "What light do you use on a mirror ball?", "acceptedAnswer": {"@type": "Answer", "text": "A pinspot, whose narrow beam is often around 6 degrees. A wide floodlight spills past the ball and washes out the spots."}}, {"@type": "Question", "name": "Can you use a mirror ball to watch a solar eclipse?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, by watching the images on a wall and never looking at the Sun. Astronomers did it during the partial eclipse of October 25, 2022."}}, {"@type": "Question", "name": "Can you shine a laser at a mirror ball?", "acceptedAnswer": {"@type": "Answer", "text": "Only under a qualified laser safety officer in a properly authorized show. The ball sends reflected beams in many directions, including into the audience."}}]}</script><style>@font-face{font-family:'Gravitas One';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/gravitas-one-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-italic.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/source-serif-4-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2')}/* The Mirror Ball: a bottle-green ballroom with the house lights off, silvered glass, and gels in rose and amber. The hub's instrument is the room itself: a ball, a lamp and a wall. */
+:root{
+  color-scheme:light;
+  --bg:#d3dcd9; --paper:#f3f7f5; --paper2:#b4c3bf; --ink:#06201d; --muted:#3d5752; --line:rgba(6,32,29,.2); --beam:#a90f42; --beam-ink:#fff4f6; --red:#a90f42; --blue:#0b5a50; --link:#0b5a50; --hl:#ffc56b; --glow:rgba(0,0,0,0); --case:#06201d; --case2:#0c2f2b; --etch:#b3c6c1; --gold:#a90f42;
+  --f-display:"Gravitas One","Bodoni Ultra","Bodoni MT Black",Didot,serif; --f-body:"Source Serif 4","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --measure:66ch;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){color-scheme:dark;
+  --bg:#041614; --paper:#0b2724; --paper2:#153a35; --ink:#e6efec; --muted:#93aca6; --line:rgba(230,239,236,.16); --beam:#ff8ea8; --beam-ink:#2b0310; --red:#ff8ea8; --blue:#9fe0d4; --link:#9fe0d4; --hl:#6b4a12; --glow:rgba(255,142,168,.4); --case:#020d0c; --case2:#0a211e; --etch:#a9bfb9; --gold:#ffc56b}}
+:root[data-theme="dark"]{color-scheme:dark;
+  --bg:#041614; --paper:#0b2724; --paper2:#153a35; --ink:#e6efec; --muted:#93aca6; --line:rgba(230,239,236,.16); --beam:#ff8ea8; --beam-ink:#2b0310; --red:#ff8ea8; --blue:#9fe0d4; --link:#9fe0d4; --hl:#6b4a12; --glow:rgba(255,142,168,.4); --case:#020d0c; --case2:#0a211e; --etch:#a9bfb9; --gold:#ffc56b}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.14rem/1.62 var(--f-body)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--beam);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--beam);box-shadow:0 0 10px var(--glow);z-index:20}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem max(16px,env(safe-area-inset-right,0px)) .8rem max(16px,env(safe-area-inset-left,0px));
+  font:600 .74rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;background:var(--case);color:#f0e9dc;border-bottom:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.mast a{color:#f0e9dc;text-decoration:none}.mast .sep{margin:0 .5rem;color:#6d655a}.mast .nm{color:var(--beam)}
+.theme-btn{font:600 .68rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:transparent;color:#f0e9dc;border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;cursor:pointer}
+
+/* hero: the dome and the console */
+.hero{padding:clamp(1.5rem,5vw,3.6rem) max(16px,env(safe-area-inset-right,0px)) 2.4rem max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line);overflow:hidden}
+.hero-in{max-width:78rem;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,3.2rem);align-items:center}
+.kicker,.k{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
+.title{font:400 clamp(3.3rem,8.4vw,7.2rem)/.94 var(--f-display);letter-spacing:-.015em;text-transform:none;margin:0 0 1.4rem;max-width:min-content}
+@keyframes fire{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.dek{font:italic 400 clamp(1.2rem,2.4vw,1.5rem)/1.38 var(--f-body);max-width:33rem;margin:0 0 1rem}
+.stats{font:400 .78rem/1.7 var(--f-mono);color:var(--muted)}.stats b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.cta a{font:600 .74rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:1px solid var(--ink);border-radius:3px;padding:.85rem 1rem}
+.cta a.primary{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}
+.mb{display:flex;flex-direction:column;align-items:center;gap:clamp(2rem,5vw,3.6rem)}
+.mb-g{width:min(64vw,21rem);aspect-ratio:1;border-radius:50%;cursor:grab;touch-action:pan-y}.mb-g:active{cursor:grabbing}
+.mb-k{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.7rem 1.3rem;padding:.75rem 1.1rem;background:rgba(2,13,12,.82);border:1px solid rgba(214,232,227,.28);border-radius:999px;font:600 .86rem/1 var(--f-mono);color:#e6efec}
+.mb-l{display:flex;align-items:center;gap:.35rem}.mb-l span{margin-right:.35rem}
+.mb-l button{width:2.75rem;height:2.75rem;padding:0;border:0;border-radius:50%;background:transparent;cursor:pointer}
+.mb-l svg{display:block;width:1.5rem;margin:auto;fill:#8fa8a2}.mb-l button[aria-pressed="true"]{background:#e6efec}.mb-l button[aria-pressed="true"] svg{fill:#a90f42}
+.mb-r{display:flex;align-items:center;gap:.7rem}.mb-r input{width:9rem;height:2.75rem;margin:0;accent-color:#ff8ea8;cursor:pointer}
+.mb-m{font:inherit;min-width:4.6rem;min-height:2.75rem;border:0;border-radius:999px;background:#ff8ea8;color:#2b0310;cursor:pointer}
+.mb-k button:focus-visible,.mb-r input:focus-visible{outline:3px solid #ffc56b;outline-offset:2px}
+
+/* contents: the cue list */
+.back{max-width:78rem;margin:2.5rem auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.tracks{background:var(--case);color:var(--etch);border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:clamp(1rem,2.6vw,1.6rem)}
+.tracks .sl{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0 0 .7rem}
+.tracks ol{list-style:none;margin:0;padding:0}
+.back .tracks ol{columns:22rem;column-gap:2.4rem}
+.tracks li{break-inside:avoid}
+.tracks li.part{padding:1rem 0 .5rem;font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);border-top:1px solid color-mix(in srgb,var(--beam) 35%,transparent);margin-top:.4rem}
+.tracks li a{display:grid;grid-template-columns:2.3rem 1fr auto;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid rgba(230,235,238,.09);text-decoration:none;color:var(--etch)}
+.tracks .tn{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tracks .tt{font:400 1rem/1.25 var(--f-body);color:#f0e9dc}
+.tracks .td{font:400 .68rem/1 var(--f-mono);color:#6f7a86}
+.tracks li a:hover .tt{color:#fff}.tracks li a.on{background:var(--beam);border-radius:3px;padding-left:.5rem;padding-right:.5rem;border-color:transparent}
+.tracks li a.on .tt,.tracks li a.on .tn,.tracks li a.on .td{color:var(--beam-ink)}
+
+/* lede, paths */
+.col{max-width:var(--measure);margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));min-width:0;overflow-wrap:anywhere}
+.lede{font-size:1.22rem;padding-top:2rem}.lede p:first-of-type::first-letter{font:400 3.2em/.85 var(--f-display);float:left;margin:.1em .14em 0 0;color:var(--beam)}
+.paths{max-width:78rem;margin:0 auto 3rem;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.paths h2{font:400 1.8rem/1.15 var(--f-display);text-transform:none}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.path{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--beam);border-radius:6px;padding:1.1rem 1.2rem 1.2rem}
+.path b{font:400 1.3rem/1.2 var(--f-display);text-transform:none;display:block;margin-bottom:.4rem}.path p{font-size:1rem;margin:.2rem 0 .6rem}
+.path a{font:600 .74rem/1.9 var(--f-mono);margin-right:.5rem}
+
+/* sections */
+.layout{display:grid;grid-template-columns:19rem minmax(0,1fr);gap:2rem;max-width:84rem;margin:0 auto;padding-top:1.4rem}
+.layout>.col{width:100%}.layout>.col.wide{max-width:66rem}.col.wide h1{max-width:22ch}
+.layout>.tracks{position:sticky;top:1rem;align-self:start;max-height:calc(100vh - 2rem);overflow:auto;margin-left:max(16px,env(safe-area-inset-left,0px));font-size:.95rem}
+.layout>.tracks .tt{font-size:.93rem}
+h1{font:400 clamp(1.9rem,4.4vw,3.1rem)/1.08 var(--f-display);text-transform:none;letter-spacing:0;margin:.5rem 0 1.1rem;text-wrap:balance}
+article h3,.col h2{font:600 clamp(1.4rem,3vw,1.8rem)/1.2 var(--f-body);margin:2.4rem 0 .6rem;text-wrap:balance}
+article h3 .anchor,article h4 .anchor{margin-left:.35rem;color:var(--muted);text-decoration:none;opacity:0;font-size:.7em}
+article h3:hover .anchor{opacity:1}
+article h4{font:600 1.15rem/1.3 var(--f-body);margin:1.6rem 0 .3rem}
+.readmeta{font:400 .76rem/1.4 var(--f-mono);color:var(--muted);margin:0}.readmeta .tn{color:var(--beam);font-weight:600}
+p.short{background:var(--paper);border-left:2px solid var(--beam);padding:1rem 1.2rem;border-radius:0 6px 6px 0;font-size:1.12rem}
+.intoc{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.9rem 1.1rem;margin:1rem 0}
+.intoc ol{margin:.2rem 0 0;padding-left:1.2rem;font-size:.98rem;columns:2;column-gap:2rem}.intoc li{break-inside:avoid}
+sup.fn{font:600 .6em/0 var(--f-mono);margin-left:.08em}sup.fn a{text-decoration:none;color:var(--beam)}
+sup.fn .fc{margin-right:.1em}
+article table{width:100%;border-collapse:collapse;font-size:.98rem;margin:1rem 0;display:block;overflow-x:auto}
+article th,article td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+article th{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:2px solid var(--blue);font-style:italic}
+.qa{margin:2.6rem 0;background:var(--paper);border-radius:6px;padding:1rem 1.3rem}.qa dt{font-weight:600;margin-top:.8rem}.qa dd{margin:.2rem 0 0}
+.fix{font:400 .8rem/1.4 var(--f-mono)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2.4rem 0}
+nav.pn a{display:block;padding:1rem;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--ink);font:600 1.05rem/1.25 var(--f-body);background:var(--paper)}
+nav.pn a span{display:block;font:600 .68rem/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}nav.pn .nx{text-align:right}
+.refs{font-size:.93rem;border-top:1px solid var(--line);margin-top:2rem}.refs li{margin:.25rem 0;overflow-wrap:anywhere}
+.allsec{border-top:1px solid var(--beam);margin-top:3rem;padding-top:1rem}
+
+/* modules: always dark, like the room */
+.mod{background:var(--case);color:#f0e9dc;border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:1.2rem clamp(1rem,3vw,1.6rem);margin:2rem 0;min-width:0;max-width:100%;border-top:1px solid var(--beam);
+  --ink:#f0e9dc;--muted:#a39a8c;--line:rgba(240,233,220,.13);--link:#ff4b2b;--paper:#161412;--beam:#ff4b2b;--beam-ink:#ffffff}
+.mod .kick{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0}
+.mod h3{font:400 1.5rem/1.2 var(--f-display);text-transform:none;margin:.6rem 0 .5rem;color:#fff}
+.mod-head p{font-size:.98rem;color:#aab4be;margin:.2rem 0 1rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin:.4rem 0 .8rem}
+.tools input{font:400 1rem/1.2 var(--f-mono);padding:.6rem .7rem;border:1px solid var(--line);border-radius:4px;background:#020305;color:#f0e9dc;min-width:min(100%,20rem);flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem}
+.chips button{font:600 .66rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:.5rem .65rem;border-radius:3px;border:1px solid var(--line);background:transparent;color:#f0e9dc;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.cnt{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tbl{overflow-x:auto;max-width:100%}
+.dc{width:100%;border-collapse:collapse;font-size:.96rem;min-width:38rem}
+.dc th,.dc td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+.dc th{white-space:nowrap;font:600 .66rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#8d98a4}
+.dc th,.dc td{overflow-wrap:break-word}
+.dc td.nm{font:600 1.02rem/1.25 var(--f-body);color:#fff;min-width:11rem}
+.dc .ex{font:400 .72rem/1.4 var(--f-mono);color:#8d98a4}
+.dc td.k{text-transform:none;letter-spacing:0;font:400 .78rem/1.45 var(--f-mono);color:#c6ced6;overflow-wrap:normal}
+.dc .st{display:inline-block;white-space:nowrap;overflow-wrap:normal;font:600 .6rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.3rem .4rem;border:1px solid currentColor;border-radius:2px;color:#8d98a4}
+.dc .st.law{color:#ff4257}.dc .st.condition{color:#ffb347}.dc .st.guidance{color:#6f97ff}.dc .st.standard{color:var(--beam)}
+.dc tr.hide,.gl li.hide,.tl li.hide{display:none}
+a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--beam);max-height:34rem;overflow:auto}
+.tl li{padding:.4rem 0 .6rem 1rem;position:relative;font-size:.98rem}.tl li::before{content:"";position:absolute;left:-.3rem;top:.8rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--beam);box-shadow:0 0 8px color-mix(in srgb,var(--beam) 70%,transparent)}
+.tl .d{display:block;font:600 .66rem/1.5 var(--f-mono);color:var(--beam)}
+.gl{list-style:none;margin:0;padding:0;columns:20rem;column-gap:2rem}.gl li{break-inside:avoid;margin:0 0 .7rem;font-size:.98rem}.gl dfn{font:600 1.05rem/1.2 var(--f-body);font-style:normal;color:#fff;display:block}
+.res li{margin:.4rem 0;font-size:.98rem}
+#quiz .q{margin:0 0 1.2rem}#quiz .q p{margin:.2rem 0 .5rem;font-size:1.06rem}
+#quiz button{display:block;width:100%;text-align:left;font:400 1rem/1.3 var(--f-body);background:#0c1118;color:#f0e9dc;border:1px solid var(--line);border-radius:4px;padding:.6rem .8rem;margin:.3rem 0;cursor:pointer}
+#quiz button.right{border-color:var(--beam);background:#0a2415}#quiz button.wrong{border-color:#ff4257;background:#2a0a10}
+#quiz .why{font-size:.96rem;color:#aab4be}
+
+/* footer */
+.foot{background:var(--case);color:var(--etch);margin-top:3rem;padding:2rem max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));font-size:.93rem;border-top:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.foot-in{max-width:78rem;margin:0 auto}.foot a{color:#f0e9dc}.foot .k{color:var(--beam)}
+.sis{list-style:none;padding:0;columns:18rem;column-gap:2rem;margin:0 0 1.4rem}.sis li{margin:.2rem 0}.sis span{color:var(--etch)}
+
+@media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)}.layout>.tracks{position:static;max-height:none;margin:0 max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px));order:2}}
+@media (max-width:760px){.hero-in{grid-template-columns:minmax(0,1fr)}.intoc ol{columns:1}.pn{grid-template-columns:1fr}nav.pn .nx{text-align:left}}
+@media print{.mast,.tracks,.foot,.progress,.cta,.console{display:none}}
+
+/* the hub's hero is the dark room in both themes */
+.hero{position:relative;background:radial-gradient(60rem 40rem at 72% 34%,#0e3a34,transparent 70%),#04191a;background-color:#041917;color:#e6efec;--ink:#e6efec;--muted:#a3bab4;--line:rgba(230,239,236,.2);--beam:#ff8ea8;--beam-ink:#2b0310;--link:#9fe0d4;padding-top:clamp(1.4rem,4vw,3rem);padding-bottom:clamp(2rem,4vw,3.4rem)}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.hero-in{position:relative}
+@media (max-width:760px){.hero-v{order:-1}.mb{gap:1.6rem}.mb-k{border-radius:1.6rem;gap:.4rem 1.1rem;padding:.6rem 1rem}.mb-g{margin-top:2.2rem;width:min(58vw,16rem)}.title{font-size:clamp(3.2rem,16.5vw,4.6rem)}}
+
+article th,article td{overflow-wrap:normal}
+/* the dark panels keep rose and pale green in both themes */
+.mast,.tracks,.mod,.foot{--beam:#ff8ea8;--beam-ink:#2b0310;--link:#9fe0d4;--red:#ff8ea8}
+.mod{--paper:#0a211e}.tools input{background:#010807}#quiz button{background:#0a211e}#quiz button.right{border-color:#9fe0d4;background:#0f3d35}#quiz button.wrong{background:#3a0c1c;border-color:#ff8ea8}
+.dc .st{color:#b3c6c1}.dc .st.stage,.dc .st.motor{color:#ff8ea8}.dc .st.giant,.dc .st.pinspot{color:#ffc56b}.dc .st.space{color:#9fd0ff}.dc .st.art{color:#d9b8ff}.dc .st.screen{color:#ffb08a}.dc .st.venue,.dc .st.ball{color:#9fe0d4}
+</style>
+<!-- tpa-meta-pixel: Meta base code. Measurement only - see the footer note. -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2368576097306858&amp;ev=PageView&amp;noscript=1"/></noscript>
+<style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
+</head><body><a class="skip" href="#main">Skip to the text</a><div class="progress" id="progress" aria-hidden="true"></div>
+<header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">The Mirror Ball</a></span><button class="theme-btn" id="theme-btn" type="button">House lights</button></header>
+<div class="layout"><nav class="tracks" aria-label="Sections"><p class="sl">Contents</p><ol><li><a href="/basics/"><span class="tn">01</span><span class="tt">A thousand little mirrors</span><span class="td">6 min</span></a></li><li><a href="/history/"><span class="tn">02</span><span class="tt">Older than disco by 70 years</span><span class="td">7 min</span></a></li><li><a href="/build/"><span class="tn">03</span><span class="tt">Made in Louisville</span><span class="td">12 min</span></a></li><li><a href="/light/" aria-current=page class=on><span class="tn">04</span><span class="tt">What the light is doing</span><span class="td">10 min</span></a></li><li><a href="/disco/"><span class="tn">05</span><span class="tt">The room before the ball</span><span class="td">9 min</span></a></li><li><a href="/stage/"><span class="tn">06</span><span class="tt">Bigger than the band</span><span class="td">19 min</span></a></li><li><a href="/film/"><span class="tn">07</span><span class="tt">Second lead in every dance scene</span><span class="td">5 min</span></a></li><li><a href="/art/"><span class="tn">08</span><span class="tt">Hung in the museum</span><span class="td">9 min</span></a></li><li><a href="/space/"><span class="tn">09</span><span class="tt">Mirror balls in orbit</span><span class="td">8 min</span></a></li><li><a href="/now/"><span class="tn">10</span><span class="tt">Still turning</span><span class="td">7 min</span></a></li><li><a href="/balls/"><span class="tn">DB</span><span class="tt">Famous mirror balls</span><span class="td"></span></a></li><li><a href="/sizes/"><span class="tn">DB</span><span class="tt">Sizes, motors and lamps</span><span class="td"></span></a></li><li><a href="/glossary/"><span class="tn">DB</span><span class="tt">Glossary</span><span class="td"></span></a></li><li><a href="/all/"><span class="tn">DB</span><span class="tt">Everything on one page</span><span class="td"></span></a></li></ol></nav><main class="col" id="main">
+<p class="readmeta"><span class="tn">04</span> · about 10 min · updated December 2026</p>
+<h1>What the light is doing</h1>
+<nav class="intoc" aria-label="On this page"><p class="k">In this chapter</p><ol><li><a href="#how-does-a-mirror-ball-make-spots-of-light">How does a mirror ball make spots of light?</a></li><li><a href="#why-are-the-spots-round-if-the-tiles-are-square">Why are the spots round if the tiles are square?</a></li><li><a href="#why-do-the-spots-move-faster-than-the-ball">Why do the spots move faster than the ball?</a></li><li><a href="#how-many-spots-does-a-mirror-ball-throw">How many spots does a mirror ball throw?</a></li><li><a href="#why-use-a-pinspot-and-not-a-floodlight">Why use a pinspot and not a floodlight?</a></li><li><a href="#what-do-colors-extra-lights-and-haze-change">What do colors, extra lights and haze change?</a></li><li><a href="#do-moving-lights-copy-the-mirror-ball">Do moving lights copy the mirror ball?</a></li><li><a href="#is-it-safe-to-point-a-laser-at-a-mirror-ball">Is it safe to point a laser at a mirror ball?</a></li><li><a href="#can-you-watch-a-solar-eclipse-with-a-mirror-ball">Can you watch a solar eclipse with a mirror ball?</a></li><li><a href="#can-a-mirror-ball-start-a-fire">Can a mirror ball start a fire?</a></li><li><a href="#can-a-mirror-ball-trigger-a-seizure">Can a mirror ball trigger a seizure?</a></li><li><a href="#how-do-computers-draw-a-mirror-ball">How do computers draw a mirror ball?</a></li></ol></nav>
+<article><p class="short"><strong>The short version:</strong> Every tile is a flat mirror pointing in its own direction, so one narrow beam goes in and thousands come out. Far enough away, each spot on the wall is a picture of the lamp, which is why the spots turn round even though the tiles are square. Turn the ball and the spots sweep at up to twice its speed.</p>
+<h3 id="how-does-a-mirror-ball-make-spots-of-light">How does a mirror ball make spots of light?<a class="anchor" href="#how-does-a-mirror-ball-make-spots-of-light" aria-label="Link to this">#</a></h3>
+<p>Each tile obeys the plainest rule in optics: light leaves a mirror at the same angle it arrived.<sup class="fn"><a href="#src-92" data-n="92">92</a></sup> A flat, smooth mirror also keeps parallel rays parallel,<sup class="fn"><a href="#src-92" data-n="92">92</a></sup> so a tile sends its slice of the beam away as one small beam and not as a glow. The next tile over is tilted a little differently, so its slice lands somewhere else.<sup class="fn"><a href="#src-93" data-n="93">93</a></sup></p>
+<p>A white-painted ball under the same lamp would only look bright. Its surface is rough at small scale, every speck faces its own way, and the light scatters in all directions.<sup class="fn"><a href="#src-92" data-n="92">92</a></sup></p>
+<h3 id="why-are-the-spots-round-if-the-tiles-are-square">Why are the spots round if the tiles are square?<a class="anchor" href="#why-are-the-spots-round-if-the-tiles-are-square" aria-label="Link to this">#</a></h3>
+<p>Because at a distance you are looking at an image of the light source and no longer at the shape of the tile. The Sun is round and so is the face of a pinspot, so the spots are too. A small mirror behaves like the hole in a pinhole camera, and astronomers who studied disco balls call the tiles "pinhead mirrors" for that reason.<sup class="fn"><a href="#src-94" data-n="94">94</a></sup> Hold a card right beside the ball and you get little squares. Move it across the room and the squares turn into circles,<sup class="fn"><a href="#src-94" data-n="94">94</a></sup> or into ovals where they strike a wall at a slant.</p>
+<p>Sunlight shows it best. Robert Cumming of Onsala Space Observatory in Sweden hung up a ball bought for New Year's Eve and noticed that "each bright patch on the walls was an image of the Sun."<sup class="fn"><a href="#src-25" data-n="25">25</a></sup> Recognizable solar disks start about 2 m from the ball.<sup class="fn"><a href="#src-94" data-n="94">94</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-95" data-n="95">95</a></sup> At 10 m each one is roughly 9 cm across.<sup class="fn"><a href="#src-94" data-n="94">94</a></sup></p>
+<p>Tile size sets the sharpness. If a tile is too large, light from different parts of the source overlaps; if it is too small, diffraction smears the picture.<sup class="fn"><a href="#src-25" data-n="25">25</a></sup> For the 4 mm to 1 cm mirrors on typical balls, the sharpest focus falls between about 15 m and 91 m, though the spots look round long before that.<sup class="fn"><a href="#src-94" data-n="94">94</a></sup> Mirrors silvered on the back add a quirk of their own: a ghost can appear on each side of the main image, so one tile throws three spots.<sup class="fn"><a href="#src-94" data-n="94">94</a></sup></p>
+<h3 id="why-do-the-spots-move-faster-than-the-ball">Why do the spots move faster than the ball?<a class="anchor" href="#why-do-the-spots-move-faster-than-the-ball" aria-label="Link to this">#</a></h3>
+<p>Turn a mirror by some angle and the reflected beam turns by twice that angle, as long as everything stays in one flat plane, like the top of a table. The tilt changes the angle going in and the angle going out, and the two add up.<sup class="fn"><a href="#src-96" data-n="96">96</a></sup> Engineers at the LIGO gravitational-wave observatory have a slide about it titled "The Infamous Optical Lever Factor of Two."<sup class="fn"><a href="#src-96" data-n="96">96</a></sup></p>
+<p>Two is the most a ball can manage. It holds for tiles around the equator when the lamp is level with the ball. Tiles nearer the poles throw slower spots, and so does the equator when the lamp sits high: with the light coming down at 45 degrees, the factor there falls to about 1.4.</p>
+<p>At one turn a minute the ball covers 6 degrees a second, and with a level lamp a beam off its equator swings through 12. Where that beam meets a wall 5 m away head-on, the spot travels about 1 m every second, a slow walk. A 3 rpm motor makes it about 3 m a second, which is a run. Twice the distance doubles the speed again, so the same motor looks faster in a big hall than in a living room.</p>
+<h3 id="how-many-spots-does-a-mirror-ball-throw">How many spots does a mirror ball throw?<a class="anchor" href="#how-many-spots-does-a-mirror-ball-throw" aria-label="Link to this">#</a></h3>
+<p>About one for each tile the light can reach. A single lamp can light half the ball at most, so a 50 cm ball with 10 mm tiles, about 7,900 of them by plain geometry, has fewer than 4,000 at work under one beam.</p>
+<p>Three things change the picture on the wall, if the lamp stays put and lights the whole near side of the ball:</p>
+<table>
+<thead>
+<tr>
+<th>Change</th>
+<th>What happens to the spots</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Smaller tiles, same ball</td>
+<td>More of them, each dimmer, packed closer together</td>
+</tr>
+<tr>
+<td>Bigger ball, same tiles</td>
+<td>More of them, each about as bright, packed closer together</td>
+</tr>
+<tr>
+<td>Wall farther away</td>
+<td>Each one larger, dimmer, faster and farther from its neighbors</td>
+</tr>
+</tbody>
+</table>
+<p>The dimming is steep. In direct sun, a tile 1 cm square makes about 6,100 lux in a spot 5 cm wide and about 1,500 once the spot has spread to 10 cm.<sup class="fn"><a href="#src-94" data-n="94">94</a></sup></p>
+<h3 id="why-use-a-pinspot-and-not-a-floodlight">Why use a pinspot and not a floodlight?<a class="anchor" href="#why-use-a-pinspot-and-not-a-floodlight" aria-label="Link to this">#</a></h3>
+<p>A pinspot puts nearly all of its light on the ball. A wide beam spills past, leaving a glow and the ball's own shadow on the wall behind,<sup class="fn"><a href="#src-81" data-n="81">81</a></sup> and the extra light washes out the spots you wanted. Ed Warren, a touring lighting designer, warns about the same overspill.<sup class="fn"><a href="#src-97" data-n="97">97</a></sup></p>
+<p>A wide lamp is also a big source, and since every spot is a picture of the source, a big one makes fat, soft spots.</p>
+<p>The classic pinspot lamp is the PAR 36, commonly a 6-volt, 30-watt halogen with screw terminals.<sup class="fn"><a href="#src-98" data-n="98">98</a></sup> The one in Eurolite's 30 cm kit has a 6-degree beam and is rated for 200 hours.<sup class="fn"><a href="#src-77" data-n="77">77</a></sup> LED versions do the same job on less power:</p>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Power</th>
+<th>Beam</th>
+<th>Rated life</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Halogen PAR 36 in the Eurolite T-36<sup class="fn"><a href="#src-77" data-n="77">77</a></sup></td>
+<td>30 W</td>
+<td>6 degrees</td>
+<td>200 hours</td>
+</tr>
+<tr>
+<td>LED PAR 36 from Techni-Lux<sup class="fn"><a href="#src-99" data-n="99">99</a></sup></td>
+<td>10 W</td>
+<td>5 to 6 degrees</td>
+<td>3,000 hours</td>
+</tr>
+<tr>
+<td>Chauvet LED Pinspot 2<sup class="fn"><a href="#src-100" data-n="100">100</a></sup></td>
+<td>3 W LED</td>
+<td>6 or 9 degrees</td>
+<td>not listed</td>
+</tr>
+</tbody>
+</table>
+<p>The Chauvet shows what a few degrees cost. Two meters out it measures 4,120 lux through the 6-degree lens and 1,335 through the 9-degree one, from the same LED.<sup class="fn"><a href="#src-100" data-n="100">100</a></sup></p>
+<h3 id="what-do-colors-extra-lights-and-haze-change">What do colors, extra lights and haze change?<a class="anchor" href="#what-do-colors-extra-lights-and-haze-change" aria-label="Link to this">#</a></h3>
+<p>White light gives white spots, and a colored lamp gives colored ones, because silvered glass sends back what it receives. Some kits put a motorized color wheel in front of the pinspot; Eurolite's turns 2.5 times a minute.<sup class="fn"><a href="#src-77" data-n="77">77</a></sup></p>
+<p>Every added lamp throws its own full set of spots from its own direction. For a ball in the middle of a room, one retailer suggests four lights spaced around it, and advises against a single lamp dead in front, since the reflections come straight back at the fixture.<sup class="fn"><a href="#src-81" data-n="81">81</a></sup> A Chicago club that hung 470 balls in 2020 used 24 four-color LED pinspots.<sup class="fn"><a href="#src-101" data-n="101">101</a></sup></p>
+<p>Haze makes the beams visible on their way to the wall, so the ball grows spokes. The <a href="https://fog.cold.fyi/">guide to fog and haze</a> covers the machines. Warren hangs balls in matching pairs that turn in opposite directions, and works with Mirrorball Paul on custom ones with smoke machines inside.<sup class="fn"><a href="#src-97" data-n="97">97</a></sup></p>
+<h3 id="do-moving-lights-copy-the-mirror-ball">Do moving lights copy the mirror ball?<a class="anchor" href="#do-moving-lights-copy-the-mirror-ball" aria-label="Link to this">#</a></h3>
+<p>They share its main part. Scanners steer the beam with a moving mirror,<sup class="fn"><a href="#src-102" data-n="102">102</a></sup> and manufacturers fought over them from the late 1980s until fixtures on moving yokes took over around 1995.<sup class="fn"><a href="#src-103" data-n="103">103</a></sup> Those moving heads swing the whole fixture, typically through as much as 540 degrees of pan and 260 of tilt.<sup class="fn"><a href="#src-102" data-n="102">102</a></sup></p>
+<p>One fixture skips the metaphor. The Equinox Fusion Reflecta is a moving head with a flat mirror that flips over to show half a mirror ball, 200 mm across, on the back.<sup class="fn"><a href="#src-104" data-n="104">104</a></sup></p>
+<h3 id="is-it-safe-to-point-a-laser-at-a-mirror-ball">Is it safe to point a laser at a mirror ball?<a class="anchor" href="#is-it-safe-to-point-a-laser-at-a-mirror-ball" aria-label="Link to this">#</a></h3>
+<p>Not without someone qualified in charge. A ball splits one beam into many and sends them everywhere, the audience included. The FDA's reporting guide for laser shows lists rotating mirror balls as an effect by name, wants them drawn on the plans, and says safety means accounting for "all specular reflections."<sup class="fn"><a href="#src-105" data-n="105">105</a></sup></p>
+<p>A stalled motor is part of the danger. Illinois applies its Class 1 limit for audiences to a scanning laser aimed at a mirror ball even when the ball is standing still or its speed has changed because something failed.<sup class="fn"><a href="#src-106" data-n="106">106</a></sup> The University of California, Berkeley groups mirror balls with laser scanners and says both need proper scanning safeguards.<sup class="fn"><a href="#src-107" data-n="107">107</a></sup></p>
+<p>Britain's Health and Safety Executive warns that powerful show lasers can cause "a significant eye injury" and tells organizers to restrict access to beams reflected off shiny surfaces as well as direct ones.<sup class="fn"><a href="#src-108" data-n="108">108</a></sup> The FDA's list of laser show risks adds skin burns, fire and dazzled pilots and drivers.<sup class="fn"><a href="#src-109" data-n="109">109</a></sup> ILDA, the laser display trade body, has a basic Category A standard for beam shows that forbids adding any mirror to a venue to bounce the beam. Its reason is that a tiny misalignment at the projector can miss a target "by many inches or feet."<sup class="fn"><a href="#src-110" data-n="110">110</a></sup></p>
+<p>Designers do put laser light on balls. Warren's go-to is laser source fixtures, for their "clear and crisp beams."<sup class="fn"><a href="#src-97" data-n="97">97</a></sup> Lasers in a show are work for a laser safety officer and a properly authorized show. More on the beams themselves is at <a href="https://beam.cold.fyi/">the laser guide</a>.</p>
+<h3 id="can-you-watch-a-solar-eclipse-with-a-mirror-ball">Can you watch a solar eclipse with a mirror ball?<a class="anchor" href="#can-you-watch-a-solar-eclipse-with-a-mirror-ball" aria-label="Link to this">#</a></h3>
+<p>Yes, by looking at the wall and never at the Sun. Cumming and seven co-authors set out the case in "Why every observatory needs a disco ball," published in Physics Education in March 2024.<sup class="fn"><a href="#src-94" data-n="94">94</a></sup> During the partial eclipse of October 25, 2022, in Potsdam, Germany, the spots turned into crescents that changed as the Moon moved.<sup class="fn"><a href="#src-94" data-n="94">94</a></sup></p>
+<p>The appeal is that a crowd can watch together. The ball needs no aiming, and its images can fill a room or a courtyard, so people spread out toward the walls.<sup class="fn"><a href="#src-94" data-n="94">94</a></sup> The largest sunspots show up on stiff white card from about 6 m.<sup class="fn"><a href="#src-94" data-n="94">94</a></sup> The authors consider the glare comparable to other shiny objects, because each image spreads out as it travels.<sup class="fn"><a href="#src-94" data-n="94">94</a></sup></p>
+<p>The trick is older than the paper. Alexander Pietrow, one of the authors, says somebody rediscovers it about once a decade,<sup class="fn"><a href="#src-25" data-n="25">25</a></sup> and in 2017 a teacher at Western Kentucky University called mirror projection "a long-known but little-used variation" on pinhole projection.<sup class="fn"><a href="#src-111" data-n="111">111</a></sup> The team tried a ball on visitors to an observatory exhibition in Potsdam in spring 2023, where children enjoyed spinning it.<sup class="fn"><a href="#src-95" data-n="95">95</a></sup> It also teaches reflection, pinhole images and the size of the Sun for the price of a party decoration.</p>
+<h3 id="can-a-mirror-ball-start-a-fire">Can a mirror ball start a fire?<a class="anchor" href="#can-a-mirror-ball-start-a-fire" aria-label="Link to this">#</a></h3>
+<p>Sunlight bouncing off mirrors can, and fire services want reflective objects kept out of direct sun. The cases below all involve household mirrors, none of them a mirror ball:</p>
+<table>
+<thead>
+<tr>
+<th>Place and date</th>
+<th>What was blamed</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fulham, London, 2018</td>
+<td>A concave shaving mirror<sup class="fn"><a href="#src-112" data-n="112">112</a></sup></td>
+<td>Bedroom curtain alight, one woman burned</td>
+</tr>
+<tr>
+<td>Marble Arch, London, May 22, 2022</td>
+<td>A mirror on a side table<sup class="fn"><a href="#src-113" data-n="113">113</a></sup></td>
+<td>Window frame alight, nobody hurt</td>
+</tr>
+<tr>
+<td>Alton, Hampshire, February 14, 2026</td>
+<td>A mirror on a bedroom sill<sup class="fn"><a href="#src-114" data-n="114">114</a></sup></td>
+<td>Clothes alight, two people taken to hospital</td>
+</tr>
+</tbody>
+</table>
+<p>Shape matters. A curved shaving mirror concentrates sunlight, while the outside of a ball spreads its beams apart.<sup class="fn"><a href="#src-94" data-n="94">94</a></sup> Ordinary household mirrors have still been blamed for fires, and the London Fire Brigade counted more than 100 fires started by the sun's rays in the five years to 2018.<sup class="fn"><a href="#src-112" data-n="112">112</a></sup> Its advice covers "mirrors, crystals, glass ornaments and other reflective items," out of direct sunlight at all times.<sup class="fn"><a href="#src-112" data-n="112">112</a></sup> A mirror ball is a reflective item, so keep it off a sunny windowsill.</p>
+<h3 id="can-a-mirror-ball-trigger-a-seizure">Can a mirror ball trigger a seizure?<a class="anchor" href="#can-a-mirror-ball-trigger-a-seizure" aria-label="Link to this">#</a></h3>
+<p>Factsheets from British and Australian epilepsy charities name nightclub strobes as a trigger and do not mention mirror balls.<sup class="fn"><a href="#src-115" data-n="115">115</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-116" data-n="116">116</a></sup> Britain's Epilepsy Society puts the usual danger zone at 3 to 30 flashes a second, with 16 to 25 the most likely to cause trouble, and says about 3 percent of people with epilepsy are photosensitive.<sup class="fn"><a href="#src-115" data-n="115">115</a></sup></p>
+<p>High-contrast patterns such as stripes can do it as well, more so when they flash or change direction than when they drift slowly one way.<sup class="fn"><a href="#src-115" data-n="115">115</a></sup> Eurolite prints an epilepsy warning in the manual for its ball and pinspot kit.<sup class="fn"><a href="#src-77" data-n="77">77</a></sup> Anyone affected should cover one eye with a hand and leave; Epilepsy Action Australia says that just shutting both eyes does not block enough light and may make it worse.<sup class="fn"><a href="#src-116" data-n="116">116</a></sup></p>
+<h3 id="how-do-computers-draw-a-mirror-ball">How do computers draw a mirror ball?<a class="anchor" href="#how-do-computers-draw-a-mirror-ball" aria-label="Link to this">#</a></h3>
+<p>With effort, because the spots are the hard part. Graphics people call light focused or thrown by shiny or clear things a caustic, and following rays as they bounce off polished surfaces takes a great deal of computing.<sup class="fn"><a href="#src-117" data-n="117">117</a></sup> NVIDIA engineers published a real-time method in 2020 that fires virtual photons out from the lamp and draws a small ellipse where each one lands.<sup class="fn"><a href="#src-117" data-n="117">117</a></sup> A Blender add-on called Lightsheet makes what its author calls "fake caustics."<sup class="fn"><a href="#src-118" data-n="118">118</a></sup></p>
+<p>Artists have run the math in the other direction. For Light Leaks, shown in Denmark in 2013, Kyle McDonald and Jonas Jongejan clustered 50 mirror balls, pointed three projectors at them, and worked out where each pixel would land on the walls.<sup class="fn"><a href="#src-119" data-n="119">119</a></sup></p></article>
+<section class="qa"><h2>Quick answers</h2><dl><dt>Why are mirror ball spots round when the tiles are square?</dt><dd>At a distance each spot is an image of the light source, the way a pinhole camera makes one, and the source is round. Close to the ball the spots still look square.</dd><dt>What light do you use on a mirror ball?</dt><dd>A pinspot, whose narrow beam is often around 6 degrees. A wide floodlight spills past the ball and washes out the spots.</dd><dt>Can you use a mirror ball to watch a solar eclipse?</dt><dd>Yes, by watching the images on a wall and never looking at the Sun. Astronomers did it during the partial eclipse of October 25, 2022.</dd><dt>Can you shine a laser at a mirror ball?</dt><dd>Only under a qualified laser safety officer in a properly authorized show. The ball sends reflected beams in many directions, including into the audience.</dd></dl></section>
+<p class="fix"><a href="mailto:hello@thirdpolararch.com?subject=mirrorball.cold.fyi%20-%20light">Spot a mistake? Tell us.</a></p>
+<nav class="pn"><a href="/build/"><span>Previous</span>Made in Louisville</a><a class="nx" href="/disco/"><span>Next</span>The room before the ball</a></nav>
+<section class="refs"><h2>Sources for this chapter</h2><ol><li id="src-25" value="25"><a href="https://physicsworld.com/a/light-fever-bringing-disco-to-astronomy/" rel="noopener" target="_blank">Physics World: Light fever: bringing disco to astronomy</a></li><li id="src-77" value="77"><a href="https://www.steinigke.de/download/50101860-Manual-127580-2.200-eurolite-mirror-ball-set-30cm-with-pinspot-de_en.pdf" rel="noopener" target="_blank">Steinigke Showtechnic: EUROLITE Mirror Ball Set 30cm with Pinspot, user manual</a></li><li id="src-81" value="81"><a href="https://www.bax-shop.co.uk/blog/lighting-decoration/the-mirror-ball-the-reborn-relic/" rel="noopener" target="_blank">Bax Music: The Mirror Ball: The Reborn Relic</a></li><li id="src-92" value="92"><a href="https://openbooks.lib.msu.edu/collegephysics2/chapter/the-law-of-reflection-2/" rel="noopener" target="_blank">Michigan State University Open Books: The Law of Reflection</a></li><li id="src-93" value="93"><a href="https://voiddeck.science.edu.sg/articles/space/disco-balls/" rel="noopener" target="_blank">Science Centre Singapore: From Parties to Planets: The Science of Disco Balls</a></li><li id="src-94" value="94"><a href="https://research.chalmers.se/publication/539943/file/539943_Fulltext.pdf" rel="noopener" target="_blank">Physics Education (via Chalmers University of Technology): Why every observatory needs a disco ball</a></li><li id="src-95" value="95"><a href="https://phys.org/news/2023-10-sun-safely-large-group-disco.html" rel="noopener" target="_blank">Phys.org: Want to watch the sun safely with a large group? Get a disco ball</a></li><li id="src-96" value="96"><a href="https://alog.ligo-wa.caltech.edu/aLOG/uploads/90709_20260623145249_OpticalLever_FactorOfTwo_G1200698-v1.pdf" rel="noopener" target="_blank">LIGO: The Infamous Optical Lever Factor of Two</a></li><li id="src-97" value="97"><a href="https://chauvetprofessional.com/?p=107438" rel="noopener" target="_blank">Chauvet Professional: Ed Warren - Mirror Ball Magic</a></li><li id="src-98" value="98"><a href="https://worldofstereo.com/adj-ll-4515-halogen-par-36-lamp-6v-30w/" rel="noopener" target="_blank">World of Stereo: ADJ LL-4515 Halogen Par-36 Lamp (6V 30W)</a></li><li id="src-99" value="99"><a href="https://www.techni-lux.com/Products/LedPar36/AbsoluteLumens/LD-P36SAL10NLVC5" rel="noopener" target="_blank">Techni-Lux: ABSOLUTE LUMENS: 4515/4405 LED Par 36 10w Pin Spot Sealed Beam Lamp</a></li><li id="src-100" value="100"><a href="https://www.bhphotovideo.com/c/product/751421-REG/chauvet_led_pinspot_2_led.html" rel="noopener" target="_blank">B&amp;H Photo Video: CHAUVET DJ LED Pinspot 2 White LED 3W Spotlight</a></li><li id="src-101" value="101"><a href="https://www.adj.com/blogs/news/almost-500-adj-mirror-balls-fill-new-nightclubs-ceiling" rel="noopener" target="_blank">ADJ: Almost 500 ADJ Mirror Balls Fill New Nightclub&#x27;s Ceiling</a></li><li id="src-102" value="102"><a href="https://www.thomann.co.uk/onlineexpert_page_effects_lights_lighting_effect_types.html" rel="noopener" target="_blank">Thomann: Lighting Effect Types</a></li><li id="src-103" value="103"><a href="https://www.livedesignonline.com/scanner-works" rel="noopener" target="_blank">Live Design: Scanner in the Works</a></li><li id="src-104" value="104"><a href="https://cpc.farnell.com/equinox/fusion-reflecta/mirror-ball-effect/dp/DP38465" rel="noopener" target="_blank">CPC Farnell: LED Half Mirror and Flat Mirror Ball Moving Head Light Fusion Reflecta - Equinox</a></li><li id="src-105" value="105"><a href="https://fda.gov/media/72658/download" rel="noopener" target="_blank">FDA: Reporting Guide for Laser Light Shows and Displays</a></li><li id="src-106" value="106"><a href="https://my.ilga.gov/ftp/JCAR/AdminCode/032/032003150001400R.html" rel="noopener" target="_blank">Illinois Administrative Code: Section 315.140 Additional Requirements for Entertainment Laser Light Show</a></li><li id="src-107" value="107"><a href="https://ehs.berkeley.edu/laser-safety-manual/appendix-g-laser-applications-outside-laboratory" rel="noopener" target="_blank">UC Berkeley EH&amp;S: Appendix G: Laser Applications Outside the Laboratory</a></li><li id="src-108" value="108"><a href="https://www.hse.gov.uk/pubns/indg224.htm" rel="noopener" target="_blank">Health and Safety Executive: The safety of laser lighting displays</a></li><li id="src-109" value="109"><a href="https://www.fda.gov/radiation-emitting-products/home-business-and-entertainment-products/laser-light-shows" rel="noopener" target="_blank">FDA: Laser Light Shows</a></li><li id="src-110" value="110"><a href="https://www.ilda.com/resources/Safety/ILDA-Cat-A-Standard-v1pt0.pdf" rel="noopener" target="_blank">ILDA: Category A Laser Show Standard, Version 1.0 (September 26, 2024)</a></li><li id="src-111" value="111"><a href="https://nagt.org/nagt/publications/trenches/v7-n3/v7n3p3.html" rel="noopener" target="_blank">National Association of Geoscience Teachers: Another Option: Reflecting Pinhole Images</a></li><li id="src-112" value="112"><a href="https://www.london-fire.gov.uk/incidents/2018/may/fulham-fire-caused-by-shaving-mirror" rel="noopener" target="_blank">London Fire Brigade: Fulham fire caused by shaving mirror</a></li><li id="src-113" value="113"><a href="https://london-fire.gov.uk/incidents/2022/may/firefighters-issue-warning-after-sunlight-reflecting-off-mirror-causes-fire-marble-arch" rel="noopener" target="_blank">London Fire Brigade: Firefighters issue warning after sunlight reflecting off mirror causes fire in Marble Arch</a></li><li id="src-114" value="114"><a href="https://www.hantsfire.gov.uk/incident/alton-house-fire-sparked-by-mirror-reflecting-sunlight-onto-clothes/" rel="noopener" target="_blank">Hampshire and Isle of Wight Fire and Rescue Service: Alton house fire sparked by mirror reflecting sunlight onto clothes</a></li><li id="src-115" value="115"><a href="https://epilepsysociety.org.uk/sites/default/files/2025-04/PhotosensitiveepilepsyApril2025.pdf" rel="noopener" target="_blank">Epilepsy Society: Photosensitive epilepsy (April 2025)</a></li><li id="src-116" value="116"><a href="https://www.epilepsy.org.au/wp-content/uploads/2026/05/Factsheet_Photosensitive-epilepsy_May2026.pdf" rel="noopener" target="_blank">Epilepsy Action Australia: Factsheet: Photosensitive epilepsy (May 2026)</a></li><li id="src-117" value="117"><a href="https://developer.nvidia.com/blog/generating-ray-traced-caustic-effects-in-unreal-engine-4-part-1/" rel="noopener" target="_blank">NVIDIA Technical Blog: Generating Ray-Traced Caustic Effects in Unreal Engine 4, Part 1</a></li><li id="src-118" value="118"><a href="https://www.github.com/markus-ebke/Blender-Lightsheet" rel="noopener" target="_blank">GitHub: markus-ebke/Blender-Lightsheet</a></li><li id="src-119" value="119"><a href="https://fastcompany.com/90167836/disco-meets-computer-vision-in-this-stunning-light-show" rel="noopener" target="_blank">Fast Company: Disco Meets Computer Vision In This Stunning Light Show</a></li></ol></section>
+</main></div><footer class="foot"><div class="foot-in"><p class="k">More deep dives from cold.fyi</p><ul class="sis"><li><a href="https://deepdive.cold.fyi/">Deepdive</a> <span>- every deep dive in one pool</span></li><li><a href="https://banned.cold.fyi/">Banned in Boston</a> <span>- strange Massachusetts laws, checked</span></li><li><a href="https://laugh.cold.fyi/">The Laugh</a> <span>- how laugh tracks and audiences work</span></li><li><a href="https://countdown.cold.fyi/">The Countdown</a> <span>- why we count backward</span></li><li><a href="https://jingle.cold.fyi/">The Jingle</a> <span>- how radio jingles work</span></li><li><a href="https://truck.cold.fyi/">The Truck</a> <span>- how ice cream truck music works</span></li><li><a href="https://testcard.cold.fyi/">The Test Card</a> <span>- what TV showed when nothing was on</span></li><li><a href="https://chime.cold.fyi/">The Chime</a> <span>- how short sounds work</span></li><li><a href="https://library.cold.fyi/">The Library</a> <span>- how library music works</span></li><li><a href="https://hold.cold.fyi/">The Hold</a> <span>- how hold music works</span></li><li><a href="https://mic.cold.fyi/">The Mic</a> <span>- how microphones work</span></li><li><a href="https://fog.cold.fyi/">The Fog</a> <span>- how stage fog and haze work</span></li><li><a href="https://alarm.cold.fyi/">The Alarm</a> <span>- how cities raise the alarm</span></li><li><a href="https://rider.cold.fyi/">The Rider</a> <span>- what&#x27;s really in an artist rider</span></li><li><a href="https://screen.cold.fyi/">The Screen</a> <span>- how screens and show visuals work</span></li><li><a href="https://tape.cold.fyi/">The Tape</a> <span>- how magnetic tape works</span></li><li><a href="https://neon.cold.fyi/">The Neon</a> <span>- how signs light up the world</span></li><li><a href="https://merch.cold.fyi/">The Merch</a> <span>- the band t-shirt economy</span></li><li><a href="https://split.cold.fyi/">The Split</a> <span>- how a song gets paid</span></li><li><a href="https://flyer.cold.fyi/">The Flyer</a> <span>- gig posters and party flyers</span></li><li><a href="https://stack.cold.fyi/">The Stack</a> <span>- how sound systems work</span></li><li><a href="https://run.cold.fyi/">The Run</a> <span>- how touring works</span></li><li><a href="https://exit.cold.fyi/">The Exit</a> <span>- the American highway exit and the strip mall</span></li><li><a href="https://finale.cold.fyi/">The Finale</a> <span>- how fireworks work</span></li><li><a href="https://beam.cold.fyi/">The Beam</a> <span>- how lasers work</span></li><li><a href="https://noise.cold.fyi/">The Noise</a> <span>- every sound in a city</span></li><li><a href="https://wristband.cold.fyi/">The Wristband</a> <span>- how music festivals work</span></li><li><a href="https://showfile.cold.fyi/">The Show File</a> <span>- how a dance music show is made</span></li><li><a href="https://flip.cold.fyi/">The Flip</a> <span>- how sampling works</span></li><li><a href="https://groove.cold.fyi/">The Groove</a> <span>- how a vinyl record is made</span></li><li><a href="https://radiowheel.cold.fyi/">The Radio Wheel</a> <span>- every GTA radio station, song and talk show</span></li><li><a href="https://polo.cold.fyi/">Polo</a> <span>- how Coachella works</span></li><li><a href="https://lastcall.cold.fyi/">Last Call</a> <span>- how nightlife works</span></li><li><a href="https://tickets.cold.fyi/">The Ticket</a> <span>- how a concert ticket gets from artist to fan</span></li><li><a href="https://airwaves.cold.fyi/">The Airwaves</a> <span>- every radio signal over a city</span></li><li><a href="https://streetcode.cold.fyi/">Street Code</a> <span>- every mark on the street</span></li><li><a href="https://works.cold.fyi/">How a City Works</a> <span>- the systems under every street</span></li><li><a href="https://penamnesty.cold.fyi/">The Pens Went Away</a> <span>- pharma swag</span></li></ul>
+<p>made with &lt;3 in boston · <a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any maker, venue, artist or space agency named here. General information, not legal advice.
+<a href="/corrections/">Corrections</a> · <a href="/sources/">All 325 sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=mirrorball.cold.fyi">hello@thirdpolararch.com</a></p><span class="px-note">A Meta pixel counts visits from our ads - <a href="https://thirdpolararch.com/privacy">what we collect</a>.</span></div></footer>
+<script>(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase(); };
+  function readJSON(id) { try { return JSON.parse($(id).textContent); } catch (e) { return null; } }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* theme: system by default, remembered per viewer */
+  var tb = $("theme-btn"), root = document.documentElement;
+  function isDark() { var t = root.dataset.theme; return t ? t === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches; }
+  function label() { if (tb) tb.textContent = isDark() ? "House lights" : "Lights down"; }
+  if (tb) { label(); tb.addEventListener("click", function () { var n = isDark() ? "light" : "dark"; root.dataset.theme = n; store("mirrorball-theme", n); label(); }); }
+
+  /* reading progress */
+  var pr = $("progress");
+  if (pr) window.addEventListener("scroll", function () {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    pr.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + "%";
+  }, { passive: true });
+
+  /* footnotes: hover or focus shows the source title */
+  all("sup.fn a").forEach(function (a) {
+    var li = $("src-" + a.dataset.n); if (li) a.title = li.textContent.trim();
+  });
+
+  /* chip groups + search filter helper */
+  function filter(input, chipsSel, items, attrS, attrK) {
+    var q = $(input), k = "", chips = all(chipsSel);
+    function go() {
+      var t = norm(q ? q.value.trim() : ""), n = 0;
+      items.forEach(function (el) {
+        var m = (!t || norm(el.dataset[attrS] || el.textContent).indexOf(t) > -1) && (!k || el.dataset[attrK] === k);
+        el.classList.toggle("hide", !m); if (m) n++;
+      });
+      return n;
+    }
+    chips.forEach(function (b) { b.addEventListener("click", function () { k = b.dataset[attrK]; chips.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); after(go()); }); });
+    var cnt = null, after = function (n) { if (cnt) cnt.textContent = n + " of " + items.length; };
+    if (q) q.addEventListener("input", function () { after(go()); });
+    return function (c) { cnt = c; after(go()); };
+  }
+  [["ba", "#balls"], ["si", "#sizes"]].forEach(function (t) {
+    var rows = all("#" + t[0] + "-list tr");
+    if (rows.length) filter(t[0] + "-q", t[1] + " .chips button", rows, "s", "k")($(t[0] + "-cnt"));
+  });
+  var gl = all("#gl-list li");
+  if (gl.length) filter("gl-q", "#glossary .chips button", gl, "s", "x")(null);
+  var tl = all("#tl-list li");
+  if (tl.length) filter(null, "#timeline .chips button", tl, "s", "era")(null);
+
+  /* the room: a hung ball, one lamp, and a wall. Every spot is a tile smeared by a picture of the lamp. */
+  var mb = $("mb");
+  if (mb) {
+    var hero = mb.closest(".hero"), cv = $("mb-c"), cx = cv.getContext("2d"), wall = $("mb-w"), motor = $("mb-m"), grip = $("mb-g");
+    var calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var W = 0, H = 0, D = 1, R = 100, X = 0, Y = 0, turn = .4, speed = 0, on = !calm, lamp = "round", drag = null, last = 0, seen = true, sprites = [], tiles = [], TW = 0;
+    var GEL = ["#fff1d6", "#ffe9c2", "#fff1d6", "#ffb84d", "#ff7d9b", "#7fe3d2"];
+    /* tiles laid the way a maker lays them: level rows, fewer in each row toward the poles */
+    (function () {
+      var rows = 25, a = Math.PI / rows, k = 0;
+      for (var i = 0; i < rows; i++) {
+        var la = -Math.PI / 2 + (i + .5) * a, n = Math.max(3, Math.round(2 * Math.PI * Math.cos(la) / a)), off = i * 1.7;
+        for (var j = 0; j < n; j++) { k = (k * 16807 + 11) % 2147483647; tiles.push({la: la, lo: off + j / n * 2 * Math.PI, h: a / 2 * .9, w: Math.PI / n * .9, y: Math.sin(la), c: Math.cos(la), g: GEL[(i * 7 + j * 5 + (j >> 2)) % GEL.length], q: (k % 100) / 100, d: k}); }
+      }
+    })();
+    function shape(c, r) { /* the lamp's picture, upside down as a pinhole would throw it */
+      c.beginPath();
+      if (lamp === "round") c.arc(0, 0, r, 0, 7);
+      else if (lamp === "eclipse") { c.arc(0, 0, r, .925, 5.358); c.arc(r * .55, 0, r * .8, 4.777, 1.506, true); }
+      else for (var i = 0; i < 10; i++) { var a = Math.PI / 2 + i * Math.PI / 5, q = i % 2 ? r * .5 : r * 1.2; c.lineTo(q * Math.cos(a), q * Math.sin(a)); }
+      c.closePath(); c.fill();
+    }
+    function press() { /* one sprite per gel: the lamp's picture stamped across the whole face of the tile */
+      var f = +wall.value / 100, base = Math.max(9, Math.min(W, 1500) * .0125), tile = base * (1.15 - f * 1.03), pic = base * (.2 + f * 1.02), S = Math.ceil((tile + pic * 1.3) * 2 * 1.15 * D), N = 14, fill = {round: 3.14, eclipse: 1.5, star: 1.76}[lamp];
+      sprites = {}; TW = S / D;
+      GEL.forEach(function (col) {
+        if (sprites[col]) return; var s = document.createElement("canvas"); s.width = s.height = S; var c = s.getContext("2d"); c.scale(D, D); c.fillStyle = "#fff"; c.globalCompositeOperation = "lighter"; c.globalAlpha = Math.min(1, 1.5 / (N * N * Math.min(1, fill * pic * pic / (4 * tile * tile))));
+        for (var i = 0; i < N; i++) for (var j = 0; j < N; j++) { c.save(); c.translate(TW / 2 + ((i + .5) / N * 2 - 1) * tile, TW / 2 + ((j + .5) / N * 2 - 1) * tile); shape(c, pic); c.restore(); }
+        c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.globalCompositeOperation = "source-in"; c.fillStyle = col; c.fillRect(0, 0, S, S); /* the gel */
+        sprites[col] = s;
+      });
+    }
+    function size() {
+      var b = hero.getBoundingClientRect(), g = grip.getBoundingClientRect(); W = b.width; H = b.height; D = Math.min(window.devicePixelRatio || 1, 2); cv.width = W * D; cv.height = H * D;
+      R = g.width / 2; X = g.left - b.left + R; Y = g.top - b.top + R; press(); draw();
+    }
+    var L = (function () { var v = [.62, .42, -.66], m = Math.hypot(v[0], v[1], v[2]); return v.map(function (q) { return q / m; }); })(); /* the way the light travels: from upper left, near you, into the ball */
+    function draw() {
+      var c = cx, i, t; c.setTransform(D, 0, 0, D, 0, 0); c.globalAlpha = 1; c.globalCompositeOperation = "source-over"; c.clearRect(0, 0, W, H);
+      var words = W > 760 ? W * .5 : 0, Z = Math.min(W * .34, 460);
+      c.globalCompositeOperation = "lighter";
+      for (i = 0; i < tiles.length; i++) {
+        t = tiles[i]; var lo = t.lo + turn, nx = t.c * Math.sin(lo), ny = t.y, nz = t.c * Math.cos(lo), dot = L[0] * nx + L[1] * ny + L[2] * nz;
+        if (dot >= -.2) continue; /* the lamp can't reach this tile */
+        var rx = L[0] - 2 * dot * nx, ry = L[1] - 2 * dot * ny, rz = L[2] - 2 * dot * nz;
+        if (rz > -.16) continue; /* not headed for the back wall */
+        var px = X + rx / -rz * Z, py = Y + ry / -rz * Z; if (px < -60 || px > W + 60 || py < -60 || py > H + 60) continue;
+        var st = Math.min(2.6, 1 / -rz), an = Math.atan2(ry, rx), a = Math.min(1, .5 + -dot * .8) * Math.max(.3, 1 - (st - 1) * .3);
+        if (px < words) a *= .2 + .3 * Math.max(0, (px - words * .75) / (words * .25)); else if (!words && py > Y + R * 2) { a *= .55 - (py - Y - R * 2) / (R * 2.6); if (a <= .02) continue; } /* on a phone, leave the reading alone */
+        c.globalAlpha = a; c.save(); c.translate(px, py); c.rotate(an); c.scale(st, 1); c.rotate(-an); c.drawImage(sprites[t.g], -TW / 2, -TW / 2, TW, TW); c.restore();
+      }
+      /* the ball */ var best = 0, bx = 0, by = 0;
+      c.globalCompositeOperation = "source-over"; c.globalAlpha = 1;
+      c.strokeStyle = "#8fa39f"; c.lineWidth = 1.5; c.beginPath(); c.moveTo(X, 0); c.lineTo(X, Y - R * 1.08); c.stroke();
+      c.fillStyle = "#2a3b38"; c.fillRect(X - R * .075, Y - R * 1.09, R * .15, R * .12);
+      var g = c.createRadialGradient(X - R * .3, Y - R * .3, R * .2, X, Y, R); g.addColorStop(0, "#20302e"); g.addColorStop(1, "#060d0c"); c.fillStyle = g; c.beginPath(); c.arc(X, Y, R, 0, 7); c.fill();
+      for (i = 0; i < tiles.length; i++) {
+        t = tiles[i]; lo = t.lo + turn; var cz = t.c * Math.cos(lo); if (cz < .02) continue;
+        nx = t.c * Math.sin(lo); ny = t.y; nz = cz;
+        /* what this tile shows you: a mirror looks at the room along the bounced sight line */
+        var vx = 2 * nz * nx, vy = 2 * nz * ny, vz = 2 * nz * nz - 1, spec = -(vx * L[0] + vy * L[1] + vz * L[2]), v = .13 + .24 * Math.max(0, -vy) + .1 * t.q + .2 * Math.pow(Math.max(0, Math.sin(vx * 5 + vy * 3 + t.q * 1.4)), 3);
+        var r = 150, gr = 180, b = 176; if (spec > .9) { v = 1; r = 255; gr = 248; b = 232; } else if (spec > .55) { v += (spec - .55) * 1.5; r = 226; gr = 214; b = 196; } else if (vy > .35) { r = 176; gr = 96; b = 118; v += .06; }
+        v = Math.min(1, v); c.fillStyle = "rgb(" + (r * v | 0) + "," + (gr * v | 0) + "," + (b * v | 0) + ")"; c.beginPath();
+        for (var k = 0; k < 4; k++) { var A = t.la + (k > 1 ? t.h : -t.h), O = lo + (k === 1 || k === 2 ? t.w : -t.w), qx = X + R * Math.cos(A) * Math.sin(O), qy = Y + R * Math.sin(A); if (k) c.lineTo(qx, qy); else c.moveTo(qx, qy); }
+        c.closePath(); c.fill();
+        if (spec > best) { best = spec; bx = X + R * nx; by = Y + R * ny; }
+      }
+      if (best > .96) { var q = R * .5 * (best - .94) / .06; c.save(); c.globalCompositeOperation = "lighter"; c.globalAlpha = .8; c.strokeStyle = "#fff6e4"; c.lineWidth = 1.4; c.translate(bx, by); c.beginPath(); c.moveTo(-q, 0); c.lineTo(q, 0); c.moveTo(0, -q); c.lineTo(0, q); c.stroke(); c.restore(); }
+    }
+    function tick(now) {
+      var dt = Math.min(.05, (now - last) / 1000 || 0); last = now;
+      if (!drag) { var want = on ? .13 : 0; speed += (want - speed) * Math.min(1, dt * 1.1); turn += speed * dt; }
+      draw(); if (seen && !document.hidden && (on || drag || Math.abs(speed) > .002)) requestAnimationFrame(tick); else last = -1;
+    }
+    function wake() { if (last === -1 || !last) { last = performance.now(); requestAnimationFrame(tick); } }
+    function say() { motor.setAttribute("aria-pressed", on); motor.textContent = on ? "Stop" : "Spin"; }
+    motor.addEventListener("click", function () { on = !on; say(); wake(); });
+    all("[data-lamp]", mb).forEach(function (b) { b.addEventListener("click", function () { lamp = b.dataset.lamp; all("[data-lamp]", mb).forEach(function (o) { o.setAttribute("aria-pressed", o === b); }); press(); draw(); }); });
+    wall.addEventListener("input", function () { press(); draw(); });
+    grip.addEventListener("pointerdown", function (e) { drag = {x: e.clientX, t: e.timeStamp}; speed = 0; grip.setPointerCapture(e.pointerId); wake(); });
+    grip.addEventListener("pointermove", function (e) { if (!drag) return; var d = (e.clientX - drag.x) / R, dt = Math.max(8, e.timeStamp - drag.t) / 1000; turn += d; speed = speed * .6 + Math.max(-9, Math.min(9, d / dt)) * .4; drag = {x: e.clientX, t: e.timeStamp}; });
+    ["pointerup", "pointercancel"].forEach(function (n) { grip.addEventListener(n, function () { drag = null; }); });
+    if (window.IntersectionObserver) new IntersectionObserver(function (x) { seen = x[0].isIntersecting; if (seen) wake(); }).observe(hero);
+    document.addEventListener("visibilitychange", function () { if (!document.hidden) wake(); });
+    if (window.ResizeObserver) new ResizeObserver(size).observe(hero); else window.addEventListener("resize", size);
+    say(); size(); if (on) wake();
+  }
+
+  /* quiz */
+  var qd = readJSON("quiz-data"), qz = $("quiz");
+  if (qd && qz) {
+    var score = 0, done = 0;
+    qd.forEach(function (q, i) {
+      var d = document.createElement("div"); d.className = "q";
+      d.innerHTML = "<p><b>" + (i + 1) + ".</b> " + q.q.replace(/</g, "&lt;") + "</p>";
+      q.options.forEach(function (o, j) {
+        var b = document.createElement("button"); b.type = "button"; b.textContent = o;
+        b.addEventListener("click", function () {
+          if (d.dataset.done) return; d.dataset.done = 1; done++;
+          if (j === q.answer) { score++; b.classList.add("right"); } else { b.classList.add("wrong"); d.querySelectorAll("button")[q.answer].classList.add("right"); }
+          var w = document.createElement("p"); w.className = "why";
+          w.innerHTML = q.why.replace(/</g, "&lt;") + (q.section ? ' <a href="/' + q.section + '/">Read more</a>' : "") + (done === qd.length ? " <b>Score: " + score + " of " + qd.length + ".</b>" : "");
+          d.appendChild(w);
+        });
+        d.appendChild(b);
+      });
+      qz.appendChild(d);
+    });
+  }
+})();
+</script></body></html>

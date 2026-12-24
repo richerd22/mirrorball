@@ -1,0 +1,63 @@
+# The Mirror Ball: who invented the disco ball, how it's made and how it works
+
+> An independent, cited guide to mirror balls and disco balls: the 1897 dance, the 1917 patent, how they're made in Louisville, why the spots are round, Studio 54 and the Loft, Pink Floyd, films, art, satellites and the world record.
+
+Independent cited field guide, 21,066 words, 325 sources, updated December 2026. Independent. Not affiliated with any maker, venue, artist or space agency. General information, not legal advice.
+
+## Sections
+- [A thousand little mirrors](https://mirrorball.cold.fyi/basics/): A mirror ball is a sphere covered in small flat mirrors that turns slowly in a beam of light and throws a moving spot off every tile it catches. It needs a light and a motor to do anything at all. Nobody can be shown to have invented it: a union magazine described one in 1897, 20 years before the first patent was granted.
+- [Older than disco by 70 years](https://mirrorball.cold.fyi/history/): A mirrored ball was reported at a Massachusetts electricians' dance in January 1897, and Louis Bernard Woeste's "myriad reflector" was patented in 1917. By 1925 American ballrooms were showing off theirs, and by the early 1930s mirror balls were hanging in Berlin and New Zealand too. Count from that January night to 1970, when David Mancuso's Loft parties got going in New York, and the ball had a 73-year head start on disco.
+- [Made in Louisville](https://mirrorball.cold.fyi/build/): A mirror ball is a hollow or foam sphere with thousands of small flat glass mirrors glued to it by hand, usually in rows. In the 1970s one company in Louisville, Kentucky, had a crew of women turning out more than 100,000 a year. The city still makes them on aluminum shells, while catalog balls also come on plastic, foam or fiberglass.
+- [What the light is doing](https://mirrorball.cold.fyi/light/): Every tile is a flat mirror pointing in its own direction, so one narrow beam goes in and thousands come out. Far enough away, each spot on the wall is a picture of the lamp, which is why the spots turn round even though the tiles are square. Turn the ball and the spots sweep at up to twice its speed.
+- [The room before the ball](https://mirrorball.cold.fyi/disco/): The mirror ball was already an old ballroom fixture when New York's private dance parties hung it over a new kind of crowd, largely gay, Black and Latin, around 1970. It suited rooms that wanted almost no light at all. Disco made it famous, disco's crash shrank the factory that built it, and house music kept it turning.
+- [Bigger than the band](https://mirrorball.cold.fyi/stage/): On stage the mirror ball grew until performers could ride it, climb out of it or get stuck in it. Pink Floyd had one that opened like a flower, U2 toured a 40-foot mirrored lemon, and Madonna arrived inside a disco ball made largely of LEDs. Television shrank it back down and turned it into a prize.
+- [Second lead in every dance scene](https://mirrorball.cold.fyi/film/): Mirror balls were on film by 1927, when a silent documentary about Berlin put one in its nightclub scenes. Disco made the ball a movie star, and *Saturday Night Fever* did most of the promoting. On set it has one fussy part: somebody has to keep aiming a lamp at it.
+- [Hung in the museum](https://mirrorball.cold.fyi/art/): Artists have put wigs on mirror balls, drowned them, melted them, cast them in porcelain and covered them with eclipses. The biggest public ones have hung over a Paris garden and turned beside the Irish Sea. At home, the 2020s brought melted balls, planters and a rush of shoppers that Etsy and John Lewis both measured.
+- [Mirror balls in orbit](https://mirrorball.cold.fyi/space/): At least 14 round satellites have gone up covered in prisms or mirrors, and NASA itself says one of them looks like a disco ball. Most carry glass prisms that send laser light home, which is how scientists clocked the continents moving and caught the Earth dragging space around with it. A few carried real mirrors, including three polished by schoolchildren and one, in 2018, that drew complaints from astronomers.
+- [Still turning](https://mirrorball.cold.fyi/now/): The Guinness record still belongs to a 10.33-meter inflatable from an English festival in 2014. Big ones now turn up in shopping streets, at light festivals and on beaches, small ones on wedding cakes and as planters, and Louisville still sells balls covered by hand. A 12-inch one from there was $239.99 in December 2026.
+
+## Tools and data
+- Famous mirror balls: clubs, tours, films, art, giants and satellites: https://mirrorball.cold.fyi/balls/ (data https://mirrorball.cold.fyi/balls.json)
+- Mirror ball sizes, weights, motors and pinspots: https://mirrorball.cold.fyi/sizes/ (data https://mirrorball.cold.fyi/sizes.json)
+- https://mirrorball.cold.fyi/sections.json, https://mirrorball.cold.fyi/sources.json, https://mirrorball.cold.fyi/timeline.json
+- Everything on one page: https://mirrorball.cold.fyi/all/
+
+## Sister guides
+- https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
+- https://banned.cold.fyi/ - Banned in Boston: strange Massachusetts laws, checked
+- https://laugh.cold.fyi/ - The Laugh: how laugh tracks and audiences work
+- https://countdown.cold.fyi/ - The Countdown: why we count backward
+- https://jingle.cold.fyi/ - The Jingle: how radio jingles work
+- https://truck.cold.fyi/ - The Truck: how ice cream truck music works
+- https://testcard.cold.fyi/ - The Test Card: what TV showed when nothing was on
+- https://chime.cold.fyi/ - The Chime: how short sounds work
+- https://library.cold.fyi/ - The Library: how library music works
+- https://hold.cold.fyi/ - The Hold: how hold music works
+- https://mic.cold.fyi/ - The Mic: how microphones work
+- https://fog.cold.fyi/ - The Fog: how stage fog and haze work
+- https://alarm.cold.fyi/ - The Alarm: how cities raise the alarm
+- https://rider.cold.fyi/ - The Rider: what's really in an artist rider
+- https://screen.cold.fyi/ - The Screen: how screens and show visuals work
+- https://tape.cold.fyi/ - The Tape: how magnetic tape works
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

@@ -1,0 +1,78 @@
+{
+ "title": "The Mirror Ball: who invented the disco ball, how it's made and how it works",
+ "description": "An independent, cited guide to mirror balls and disco balls: the 1897 dance, the 1917 patent, how they're made in Louisville, why the spots are round, Studio 54 and the Loft, Pink Floyd, films, art, satellites and the world record.",
+ "paths": [
+  {
+   "who": "Lights the room",
+   "title": "The desk",
+   "blurb": "Pinspots, motors, spot speed and what goes wrong.",
+   "slugs": [
+    "light",
+    "build",
+    "stage"
+   ]
+  },
+  {
+   "who": "Dances under it",
+   "title": "The floor",
+   "blurb": "The Loft, the Saint, roller rinks and one ball in the dark.",
+   "slugs": [
+    "disco",
+    "history"
+   ]
+  },
+  {
+   "who": "Likes a big one",
+   "title": "The giants",
+   "blurb": "A 40-foot lemon, a ball over Paris and the record from 2014.",
+   "slugs": [
+    "stage",
+    "art",
+    "now"
+   ]
+  },
+  {
+   "who": "Looks up",
+   "title": "The sky",
+   "blurb": "Disco balls in orbit, and an eclipse on the living room wall.",
+   "slugs": [
+    "space",
+    "light"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who invented the disco ball?",
+   "a": "Nobody knows. Louis Bernard Woeste patented one design in 1917, but a mirrored ball was reported at an electricians' dance in Charlestown, Massachusetts, on January 6, 1897."
+  },
+  {
+   "q": "Why are the spots from a disco ball round if the mirrors are square?",
+   "a": "Each small mirror acts like a pinhole, so a few meters away the spot is an image of the lamp. A round lamp makes round spots, and an eclipsed sun makes crescents."
+  },
+  {
+   "q": "How fast should a mirror ball turn?",
+   "a": "One to three turns a minute is the usual range. Makers' motors commonly run at about one."
+  },
+  {
+   "q": "Where are disco balls made?",
+   "a": "Omega in Louisville, Kentucky, was the big American maker and its handmade balls were still on sale in December 2026. Most others now come from factories in China."
+  },
+  {
+   "q": "What is the largest disco ball in the world?",
+   "a": "Guinness World Records lists a 10.33-meter inflatable from the Bestival festival on the Isle of Wight, England, measured on September 7, 2014."
+  },
+  {
+   "q": "Did Studio 54 have a disco ball?",
+   "a": "NBC News reported that balls from the Omega factory in Louisville hung over its dance floor. The club's best-remembered hanging piece was the moon and spoon."
+  },
+  {
+   "q": "Can a disco ball start a fire?",
+   "a": "Sunlight reflected off mirrors and glass can, and fire services say to keep reflective items out of direct sun. Keep a mirror ball off a sunny windowsill."
+  },
+  {
+   "q": "Is there a disco ball in space?",
+   "a": "NASA describes its LAGEOS satellite, launched in 1976, as resembling one. It is a 60-centimeter ball covered in 426 prisms that reflect lasers."
+  }
+ ]
+}

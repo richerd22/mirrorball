@@ -1,0 +1,122 @@
+[
+ {
+  "q": "What did electricians aim at a mirrored ball in Charlestown in 1897?",
+  "options": [
+   "A row of candles",
+   "A gas spotlight",
+   "A carbon arc lamp",
+   "A magic lantern"
+  ],
+  "answer": 2,
+  "why": "The hosts were the electrical workers' union, so the arc lamp was theirs.",
+  "section": "history"
+ },
+ {
+  "q": "What name was on the 1917 patent-holder's product?",
+  "options": [
+   "Myriad Reflector",
+   "Crystal Dancer",
+   "Mirrolite Globe",
+   "Night Sun"
+  ],
+  "answer": 0,
+  "why": "The ads promised \"dancing fireflies of a thousand hues.\"",
+  "section": "history"
+ },
+ {
+  "q": "On a ball with square tiles, why do distant spots look round?",
+  "options": [
+   "The glue rounds the corners",
+   "Each one is an image of a round lamp",
+   "The motor blurs them",
+   "Air bends the light"
+  ],
+  "answer": 1,
+  "why": "Every small mirror works like a pinhole.",
+  "section": "light"
+ },
+ {
+  "q": "At most, how much faster than the ball do its spots turn?",
+  "options": [
+   "The same speed",
+   "One and a half times",
+   "Twice",
+   "Four times"
+  ],
+  "answer": 2,
+  "why": "Turn a mirror and the reflected beam turns through double the angle.",
+  "section": "light"
+ },
+ {
+  "q": "What did a Louisville maker call the first strip glued around the middle?",
+  "options": [
+   "The belly band",
+   "The equator",
+   "The hatband",
+   "The starter row"
+  ],
+  "answer": 0,
+  "why": "Getting it straight was the hardest part.",
+  "section": "build"
+ },
+ {
+  "q": "What was hidden in the ceiling of the Saint's dome in New York?",
+  "options": [
+   "A second DJ booth",
+   "A snow machine",
+   "A mirror ball",
+   "A trapdoor to the roof"
+  ],
+  "answer": 2,
+  "why": "The hatch opened and it came down over the floor.",
+  "section": "disco"
+ },
+ {
+  "q": "What did U2 ride in for the PopMart encore?",
+  "options": [
+   "A mirrored lemon",
+   "A mirrored pineapple",
+   "A disco skull",
+   "A silver horse"
+  ],
+  "answer": 0,
+  "why": "It was 40 feet long and sometimes stuck.",
+  "section": "stage"
+ },
+ {
+  "q": "Who controlled the lights in the Saturday Night Fever floor?",
+  "options": [
+   "A computer",
+   "The DJ",
+   "A person, by hand",
+   "The dancers' weight"
+  ],
+  "answer": 2,
+  "why": "The production trained a young woman to play it.",
+  "section": "film"
+ },
+ {
+  "q": "How many prisms cover NASA's LAGEOS satellite?",
+  "options": [
+   "26",
+   "126",
+   "426",
+   "1,426"
+  ],
+  "answer": 2,
+  "why": "All but four are fused silica.",
+  "section": "space"
+ },
+ {
+  "q": "What was the record-setting 2014 ball at Bestival?",
+  "options": [
+   "Solid steel",
+   "An inflatable",
+   "Carved foam",
+   "A converted water tank"
+  ],
+  "answer": 1,
+  "why": "A fan kept it tight inside a net.",
+  "section": "now"
+ }
+]

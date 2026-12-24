@@ -1,0 +1,74 @@
+[
+ {
+  "term": "Retroreflector",
+  "definition": "Three mirrored faces set at right angles, which send light back toward its source whatever angle it came in at.",
+  "section": "space",
+  "source_url": "https://physicslabs.colorado.edu/demos/optics/geometrical-optics/reflection-from-flat-surfaces/retroreflector/"
+ },
+ {
+  "term": "Corner cube",
+  "definition": "The glass prism version of a retroreflector, shaped like the corner of a cube; LAGEOS carries 426.",
+  "section": "space",
+  "source_url": "https://earth.gsfc.nasa.gov/geo/missions/lageos"
+ },
+ {
+  "term": "Satellite laser ranging",
+  "definition": "Timing a laser pulse to a satellite and back to work out how far away it is.",
+  "section": "space",
+  "source_url": "https://ilrs.gsfc.nasa.gov/docs/slrover.pdf"
+ },
+ {
+  "term": "Passive satellite",
+  "definition": "One with no power, radio, sensors or moving parts, such as LAGEOS.",
+  "section": "space",
+  "source_url": "https://www.nasa.gov/missions/earth/now-40-nasas-lageos-set-the-bar-for-studies-of-earth/"
+ },
+ {
+  "term": "Frame dragging",
+  "definition": "The slight dragging of space-time around a spinning mass, predicted by general relativity.",
+  "section": "space",
+  "source_url": "https://www.gfz.de/en/section/global-geomonitoring-and-gravity-field/overview/translate-to-english-detailseite-sektionsnews/einstein-test-im-erdorbit-satellitenbahnen-zeigen-wie-die-erde-die-raumzeit-mitzieht"
+ },
+ {
+  "term": "Geodesy",
+  "definition": "Measuring the Earth's shape, its orientation in space and its gravity field.",
+  "section": "space",
+  "source_url": "https://oceanservice.noaa.gov/facts/geodesy.html"
+ },
+ {
+  "term": "Glint",
+  "definition": "A brief flash of sunlight off a mirror on a turning satellite; Ajisai's last about a hundredth of a second.",
+  "section": "space",
+  "source_url": "https://arxiv.org/html/2511.16780v1"
+ },
+ {
+  "term": "Visual magnitude",
+  "definition": "The scale for brightness in the sky, where a bigger number means dimmer; the IAU limit for low satellites is 7.",
+  "section": "space",
+  "source_url": "https://arxiv.org/pdf/2412.08244"
+ },
+ {
+  "term": "Rotosphere",
+  "definition": "Chauvet's 2011 LED fixture that throws colored beams through 124 lenses in place of a mirror ball and spotlight.",
+  "section": "now",
+  "source_url": "https://www.chauvetdj.com/?p=561"
+ },
+ {
+  "term": "Kinetic lighting",
+  "definition": "Lights, or sometimes mirrors, moved by motors during a show.",
+  "section": "now",
+  "source_url": "https://www.fyilight.com/blog/kinetic-lights-nightclubs-2026/"
+ },
+ {
+  "term": "Foam core",
+  "definition": "A light solid center used in some mirror balls instead of a hollow shell.",
+  "section": "now",
+  "source_url": "https://www.bhphotovideo.com/c/product/1941191-REG/prox_lighting_mb_30_30_mirror_ball.html"
+ },
+ {
+  "term": "Mirror ball emoji",
+  "definition": "The hanging mirrored sphere added to phones with Unicode 14.0 in 2021.",
+  "section": "now",
+  "source_url": "https://beta.emojipedia.org/mirror-ball"
+ }
+]

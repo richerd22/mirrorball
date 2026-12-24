@@ -1,0 +1,42 @@
+[
+ {
+  "q": "What is a mirror ball made of?",
+  "a": "Small flat glass mirrors glued to a round core. The core is aluminum, plastic, foam or fiberglass, depending on the maker and the size.",
+  "section": "build"
+ },
+ {
+  "q": "How much does a mirror ball weigh?",
+  "a": "A 12-inch aluminum ball from Louisville is about 5 pounds. A 1.5 m fiberglass ball is 112 kg, or about 247 pounds.",
+  "section": "build"
+ },
+ {
+  "q": "How fast should a mirror ball spin?",
+  "a": "Slowly. One to three turns a minute is the usual range, and Eurolite's motor for balls up to 1 m makes a single turn.",
+  "section": "build"
+ },
+ {
+  "q": "How do you clean a mirror ball?",
+  "a": "Start with a soft dry cloth and follow the manual. Makers disagree about glass cleaner, and ADJ and Showtec both rule out alcohol and solvents.",
+  "section": "build"
+ },
+ {
+  "q": "Why are mirror ball spots round when the tiles are square?",
+  "a": "At a distance each spot is an image of the light source, the way a pinhole camera makes one, and the source is round. Close to the ball the spots still look square.",
+  "section": "light"
+ },
+ {
+  "q": "What light do you use on a mirror ball?",
+  "a": "A pinspot, whose narrow beam is often around 6 degrees. A wide floodlight spills past the ball and washes out the spots.",
+  "section": "light"
+ },
+ {
+  "q": "Can you use a mirror ball to watch a solar eclipse?",
+  "a": "Yes, by watching the images on a wall and never looking at the Sun. Astronomers did it during the partial eclipse of October 25, 2022.",
+  "section": "light"
+ },
+ {
+  "q": "Can you shine a laser at a mirror ball?",
+  "a": "Only under a qualified laser safety officer in a properly authorized show. The ball sends reflected beams in many directions, including into the audience.",
+  "section": "light"
+ }
+]

@@ -1,0 +1,327 @@
+[
+ {
+  "name": "Omega Mirror 12 in",
+  "maker": "Omega Mirror",
+  "diameter": "12 in (30 cm)",
+  "weight": "about 5 lb (2.3 kg)",
+  "tile": "1/2 in",
+  "kind": "Ball",
+  "detail": "Aluminum shell, handmade in Louisville; $239.99 in December 2026",
+  "source_url": "https://atasteofkentucky.com/products/handcrafted-disco-ball-by-omega-mirror-louisville-legacy-inspired-by-yolanda-baker"
+ },
+ {
+  "name": "Omega Mirror 16 in",
+  "maker": "Omega Mirror",
+  "diameter": "16 in (41 cm)",
+  "weight": "about 10 lb (4.5 kg)",
+  "tile": "1/2 in",
+  "kind": "Ball",
+  "detail": "Aluminum shell, handmade in Louisville; $399.99 in December 2026",
+  "source_url": "https://atasteofkentucky.com/products/handcrafted-disco-ball-by-omega-mirror-louisville-legacy-inspired-by-yolanda-baker"
+ },
+ {
+  "name": "Omega Mirror 20 in",
+  "maker": "Omega Mirror",
+  "diameter": "20 in (51 cm)",
+  "weight": "about 18 lb (8.2 kg)",
+  "tile": "1 in",
+  "kind": "Ball",
+  "detail": "Aluminum shell, handmade in Louisville; $599.99 in December 2026",
+  "source_url": "https://atasteofkentucky.com/products/handcrafted-disco-ball-by-omega-mirror-louisville-legacy-inspired-by-yolanda-baker"
+ },
+ {
+  "name": "Omega Mirror 28 in",
+  "maker": "Omega Mirror",
+  "diameter": "28 in (71 cm)",
+  "weight": "about 31 lb (14.1 kg)",
+  "tile": "1 in",
+  "kind": "Ball",
+  "detail": "Aluminum shell, handmade in Louisville; $1,299.99 in December 2026",
+  "source_url": "https://atasteofkentucky.com/products/handcrafted-disco-ball-by-omega-mirror-louisville-legacy-inspired-by-yolanda-baker"
+ },
+ {
+  "name": "Omega Mirror 36 in",
+  "maker": "Omega Mirror",
+  "diameter": "36 in (91 cm)",
+  "weight": "about 75 lb (34 kg)",
+  "tile": "1 in",
+  "kind": "Ball",
+  "detail": "Aluminum shell, handmade in Louisville; $1,799.99 in December 2026",
+  "source_url": "https://atasteofkentucky.com/products/handcrafted-disco-ball-by-omega-mirror-louisville-legacy-inspired-by-yolanda-baker"
+ },
+ {
+  "name": "Omega Mirror 48 in",
+  "maker": "Omega Mirror",
+  "diameter": "48 in (122 cm)",
+  "weight": "about 105 lb (47.6 kg)",
+  "tile": "1 in",
+  "kind": "Ball",
+  "detail": "Aluminum shell, handmade in Louisville; $6,499.99 in December 2026",
+  "source_url": "https://atasteofkentucky.com/products/handcrafted-disco-ball-by-omega-mirror-louisville-legacy-inspired-by-yolanda-baker"
+ },
+ {
+  "name": "Eurolite 30 cm",
+  "maker": "Eurolite",
+  "diameter": "30 cm (12 in)",
+  "weight": "1.70 kg (3.7 lb)",
+  "kind": "Ball",
+  "detail": "Sold as a set with motor and pinspot",
+  "source_url": "https://www.steinigke.de/download/50101860-Manual-127580-2.200-eurolite-mirror-ball-set-30cm-with-pinspot-de_en.pdf"
+ },
+ {
+  "name": "Eurolite 50 cm",
+  "maker": "Eurolite",
+  "diameter": "50 cm (20 in)",
+  "weight": "4.70 kg (10.4 lb)",
+  "tile": "10 x 10 mm",
+  "kind": "Ball",
+  "detail": "Plastic core, continuous axle",
+  "source_url": "https://www.steinigke.de/en/mpn5010110a-eurolite-mirror-ball-50cm.html"
+ },
+ {
+  "name": "Eurolite 50 cm, small tile",
+  "maker": "Eurolite",
+  "diameter": "50 cm (20 in)",
+  "weight": "4.5 kg (9.9 lb)",
+  "tile": "5 x 5 mm",
+  "kind": "Ball",
+  "detail": "Plastic core, continuous axle",
+  "source_url": "https://www.kirstein.de/en/Live-Studio/Light/Mirror-balls/Eurolite-Mirror-Ball-50cm-5-x-5-mm.html"
+ },
+ {
+  "name": "Eurolite 75 cm",
+  "maker": "Eurolite",
+  "diameter": "75 cm (30 in)",
+  "weight": "15 kg (33 lb) on the product page; 17.2 kg in the manual",
+  "tile": "10 x 10 mm",
+  "kind": "Ball",
+  "detail": "Steel, glass and fiberglass in the spec table; the page gives both fiberglass and plastic for the core",
+  "source_url": "https://www.steinigke.de/en/mpn50101150-eurolite-mirror-ball-75cm.html"
+ },
+ {
+  "name": "Eurolite 100 cm",
+  "maker": "Eurolite",
+  "diameter": "100 cm (39 in)",
+  "weight": "26 kg (57 lb) on the product page; 31 kg in the manual",
+  "tile": "10 x 10 mm",
+  "kind": "Ball",
+  "detail": "The page gives both fiberglass and plastic for the core",
+  "source_url": "https://www.steinigke.de/en/mpn5010150A.html"
+ },
+ {
+  "name": "Eurolite 150 cm",
+  "maker": "Eurolite",
+  "diameter": "150 cm (59 in)",
+  "weight": "112 kg (247 lb)",
+  "tile": "10 x 10 mm",
+  "kind": "Ball",
+  "detail": "Page gives both plastic and fiberglass for the core",
+  "source_url": "https://www.steinigke.de/en/mpn5010160a-eurolite-mirror-ball-150cm.html"
+ },
+ {
+  "name": "Varytec 40 cm",
+  "maker": "Varytec",
+  "diameter": "40 cm (16 in)",
+  "weight": "about 3.87 kg (8.5 lb)",
+  "tile": "10 x 10 mm",
+  "kind": "Ball",
+  "detail": "Aluminum core",
+  "source_url": "https://www.thomann.co.uk/st_spiegelkugel_40cm.htm?type=category"
+ },
+ {
+  "name": "Varytec 100 cm",
+  "maker": "Varytec",
+  "diameter": "100 cm (39 in)",
+  "weight": "31 kg (68 lb)",
+  "tile": "10 x 10 mm",
+  "kind": "Ball",
+  "detail": "Continuous axle; core not stated",
+  "source_url": "https://www.thomann.co.uk/st_spiegelkugel_100cm.htm"
+ },
+ {
+  "name": "Showtec 30 cm",
+  "maker": "Showtec",
+  "diameter": "30 cm (12 in)",
+  "weight": "2.1 kg (4.6 lb)",
+  "tile": "10 x 10 mm",
+  "kind": "Ball",
+  "detail": "Glass facets; core not stated",
+  "source_url": "https://www.thomann.co.uk/showtec_mirrorball_30cm.htm"
+ },
+ {
+  "name": "Showtec 50 cm",
+  "maker": "Showtec",
+  "diameter": "50 cm (20 in)",
+  "weight": "6.6 kg (14.6 lb)",
+  "tile": "10 x 10 mm",
+  "kind": "Ball",
+  "detail": "Glass facets; core not stated",
+  "source_url": "https://www.thomann.co.uk/showtec_mirrorball_50cm.htm"
+ },
+ {
+  "name": "Showtec Professional 100 cm",
+  "maker": "Showtec",
+  "diameter": "100 cm (39 in)",
+  "weight": "38 kg (84 lb)",
+  "tile": "10 mm",
+  "kind": "Ball",
+  "detail": "Continuous shaft",
+  "source_url": "https://www.musicstore.de/en_DE/EUR/Showtec-Mirrorball-100-cm-Professional-10X10MM/art-LIG0001696-000"
+ },
+ {
+  "name": "ADJ EM20 20 in",
+  "maker": "ADJ",
+  "diameter": "20 in (51 cm)",
+  "weight": "15 lb (6.8 kg)",
+  "tile": "10 x 10 mm",
+  "kind": "Ball",
+  "detail": "Core not stated",
+  "source_url": "https://www.adj.com/em20"
+ },
+ {
+  "name": "Eliminator EM40 40 in",
+  "maker": "Eliminator Lighting",
+  "diameter": "40 in (102 cm)",
+  "weight": "82 lb (37 kg)",
+  "tile": "0.394 in (10 mm)",
+  "kind": "Ball",
+  "detail": "Core not stated; $1,199.99 in December 2026",
+  "source_url": "https://www.guitarcenter.com/Eliminator-Lighting/EM40-40-Mirror-Ball-1500000413922.gc"
+ },
+ {
+  "name": "ProX MB-30 30 in",
+  "maker": "ProX",
+  "diameter": "30 in (76 cm)",
+  "weight": "20.95 lb (9.5 kg) net; 29.92 lb product weight",
+  "tile": "3/4 in (20 mm)",
+  "kind": "Ball",
+  "detail": "Foam core, steel center rod",
+  "source_url": "https://soundpro.com/products/prox-mb-30"
+ },
+ {
+  "name": "ProX MB-40 40 in",
+  "maker": "ProX",
+  "diameter": "40 in (102 cm)",
+  "weight": "36.6 lb (16.6 kg) net; about 44 lb also listed",
+  "tile": "3/4 in (20 mm)",
+  "kind": "Ball",
+  "detail": "Foam core, steel center rod",
+  "source_url": "https://thedjhookup.com/collections/prox-gear/products/prox-mb-40"
+ },
+ {
+  "name": "ProX MB-48 48 in",
+  "maker": "ProX",
+  "diameter": "48 in (122 cm)",
+  "weight": "about 66.1 lb (30 kg) net; 73 lb also listed",
+  "tile": "3/4 in (20 mm)",
+  "kind": "Ball",
+  "detail": "Foam core, steel rod",
+  "source_url": "https://thedjhookup.com/products/prox-mb-48"
+ },
+ {
+  "name": "ProX MB-72 72 in",
+  "maker": "ProX",
+  "diameter": "72 in (183 cm)",
+  "tile": "1 in",
+  "kind": "Ball",
+  "detail": "Foam core",
+  "source_url": "https://www.bhphotovideo.com/c/product/1941196-REG/prox_lighting_mb_72_72_mirror_ball.html"
+ },
+ {
+  "name": "Equinox 1.5 m",
+  "maker": "Equinox",
+  "diameter": "60 in (1.5 m)",
+  "weight": "112 kg (247 lb)",
+  "tile": "10 x 10 mm",
+  "kind": "Ball",
+  "detail": "Fiberglass core, steel skeleton",
+  "source_url": "https://www.simplysoundandlighting.co.uk/products/equinox-1-5m-60-mirror-ball"
+ },
+ {
+  "name": "Equinox 2.0 m",
+  "maker": "Equinox",
+  "diameter": "80 in (2 m)",
+  "weight": "179 kg (395 lb)",
+  "tile": "10 x 10 mm",
+  "kind": "Ball",
+  "detail": "Fiberglass core, steel skeleton",
+  "source_url": "https://www.simplysoundandlighting.co.uk/products/equinox-2-0m-80-mirror-ball"
+ },
+ {
+  "name": "Eurolite MD-1515 motor",
+  "maker": "Eurolite",
+  "diameter": "For balls up to 40 cm (16 in)",
+  "weight": "0.38 kg (0.8 lb)",
+  "tile": "Not applicable",
+  "kind": "Motor",
+  "detail": "1.5 rpm",
+  "source_url": "https://www.steinigke.de/download/50101860-Manual-127580-2.200-eurolite-mirror-ball-set-30cm-with-pinspot-de_en.pdf"
+ },
+ {
+  "name": "Eurolite MD-2010 motor",
+  "maker": "Eurolite",
+  "diameter": "For balls up to 50 cm (20 in)",
+  "weight": "1 kg (2.2 lb)",
+  "tile": "Not applicable",
+  "kind": "Motor",
+  "detail": "1 rpm",
+  "source_url": "https://www.musicstore.de/en_DE/EUR/Eurolite-MD-2010-Mirrorball-Motor-bis-50-cm-1-rpm/art-LIG0009001-000"
+ },
+ {
+  "name": "Eurolite MD-3010 motor",
+  "maker": "Eurolite",
+  "diameter": "For balls up to 100 cm (39 in)",
+  "weight": "5.60 kg (12.3 lb)",
+  "tile": "Not applicable",
+  "kind": "Motor",
+  "detail": "1 rpm; maker requires expert inspection before first use",
+  "source_url": "https://www.steinigke.de/en/mpn50301510.html"
+ },
+ {
+  "name": "Eurolite MD-3030 DMX motor",
+  "maker": "Eurolite",
+  "diameter": "For balls up to 100 cm (39 in)",
+  "weight": "6.20 kg (13.7 lb)",
+  "tile": "Not applicable",
+  "kind": "Motor",
+  "detail": "0 to 5 rpm, forward and reverse, DMX",
+  "source_url": "https://www.steinigke.de/en/mpn50301530.html"
+ },
+ {
+  "name": "Equinox 3 RPM rotator",
+  "maker": "Equinox",
+  "diameter": "For balls up to 50 cm (20 in)",
+  "weight": "3 kg (6.6 lb)",
+  "tile": "Not applicable",
+  "kind": "Motor",
+  "detail": "3 rpm",
+  "source_url": "https://simplysoundandlighting.co.uk/products/equinox-3-rpm-mirror-ball-rotator-up-to-50cm"
+ },
+ {
+  "name": "Eurolite T-36 pinspot",
+  "maker": "Eurolite",
+  "weight": "1.23 kg (2.7 lb)",
+  "tile": "Not applicable",
+  "kind": "Pinspot",
+  "detail": "30 W PAR 36, 3000 K, 6 degree beam",
+  "source_url": "https://www.steinigke.de/download/50101860-Manual-127580-2.200-eurolite-mirror-ball-set-30cm-with-pinspot-de_en.pdf"
+ },
+ {
+  "name": "Chauvet LED Pinspot 2",
+  "maker": "Chauvet DJ",
+  "weight": "0.9 lb (0.4 kg)",
+  "tile": "Not applicable",
+  "kind": "Pinspot",
+  "detail": "3 W white LED, 6 or 9 degree lens, 4,120 or 1,335 lux at 2 m",
+  "source_url": "https://www.bhphotovideo.com/c/product/751421-REG/chauvet_led_pinspot_2_led.html"
+ },
+ {
+  "name": "Techni-Lux LED PAR 36",
+  "maker": "Techni-Lux",
+  "diameter": "PAR 36 lamp",
+  "tile": "Not applicable",
+  "kind": "Pinspot",
+  "detail": "10 W, 5 to 6 degree beam, 3,000 hours average life",
+  "source_url": "https://www.techni-lux.com/Products/LedPar36/AbsoluteLumens/LD-P36SAL10NLVC5"
+ }
+]
