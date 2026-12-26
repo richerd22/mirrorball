@@ -1,0 +1,101 @@
+{
+ "name": "The Mirror Ball",
+ "titles": {
+  "art": "Mirror balls in art: museums, giants and melting disco balls",
+  "basics": "What a mirror ball is, and who invented it",
+  "build": "How disco balls are made, and why in Louisville",
+  "disco": "How the mirror ball got into discos: the Loft, Studio 54",
+  "film": "Mirror balls in movies, videos and games",
+  "history": "The history of the mirror ball before disco",
+  "light": "How a mirror ball makes spots of light",
+  "now": "The world's largest mirror ball, prices and who makes them",
+  "space": "Is there a disco ball in space?",
+  "stage": "Mirror balls on stage: Pink Floyd, U2, Madonna"
+ },
+ "noticed": [
+  [
+   "The spots are round but the tiles are square",
+   "/light/#why-are-the-spots-round-if-the-tiles-are-square"
+  ],
+  [
+   "The dots move faster than the ball",
+   "/light/#why-do-the-spots-move-faster-than-the-ball"
+  ],
+  [
+   "It's melting off the shelf",
+   "/art/#who-started-the-melting-disco-ball"
+  ],
+  [
+   "It's in a 1920s ballroom?",
+   "/history/#which-american-ballrooms-had-one-in-the-1920s"
+  ],
+  [
+   "There's one in orbit",
+   "/space/#is-there-really-a-disco-ball-in-space"
+  ],
+  [
+   "They came out of a giant lemon",
+   "/stage/#what-was-u2-s-mirror-ball-lemon"
+  ],
+  [
+   "It set the curtain on fire",
+   "/light/#can-a-mirror-ball-start-a-fire"
+  ],
+  [
+   "Nearly all of them came from Kentucky",
+   "/build/#who-made-the-disco-balls-of-the-1970s"
+  ],
+  [
+   "The rows get smaller at the top",
+   "/build/#why-do-the-rows-shrink-toward-the-poles"
+  ],
+  [
+   "One ball, one light, that's the whole club",
+   "/disco/#why-do-some-clubs-still-use-just-one-mirror-ball"
+  ],
+  [
+   "How heavy is that thing over my head?",
+   "/build/#is-it-dangerous-to-hang-a-mirror-ball-over-people"
+  ],
+  [
+   "The trophy is a disco ball",
+   "/stage/#what-is-the-mirrorball-trophy-made-of"
+  ]
+ ],
+ "headings": {
+  "space": {
+   "which-one-has-real-mirrors": "Which satellite has real mirrors?"
+  },
+  "now": {
+   "who-else-has-claimed-the-title": "Who else has claimed the world's largest mirror ball?"
+  },
+  "history": {
+   "did-anyone-build-their-own": "Did anyone build their own mirror ball?"
+  }
+ },
+ "also": {},
+ "nextdoor": {
+  "light": [
+   {
+    "at": "can-a-mirror-ball-trigger-a-seizure",
+    "name": "The Screen",
+    "url": "https://screen.cold.fyi/flicker/#can-strobe-lights-at-concerts-and-festivals-cause-seizures",
+    "text": "Can strobe lights at concerts and festivals cause seizures?"
+   },
+   {
+    "at": "is-it-safe-to-point-a-laser-at-a-mirror-ball",
+    "name": "The Beam",
+    "url": "https://beam.cold.fyi/safety/#can-a-laser-show-damage-a-phone-or-camera",
+    "text": "Can a laser show damage a phone or camera?"
+   }
+  ],
+  "disco": [
+   {
+    "at": "did-studio-54-have-a-disco-ball",
+    "name": "Last Call",
+    "url": "https://lastcall.cold.fyi/history/#what-was-the-loft-and-why-does-the-paradise-garage-still-matter",
+    "text": "What was the Loft, and why does the Paradise Garage still matter?"
+   }
+  ]
+ }
+}
